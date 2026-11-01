@@ -1,12 +1,12 @@
-# Compliance-scan — 2026-10-01
+# Compliance-scan — 2026-11-01
 
 EU Verordening (EG) 1223/2009 · Annex II t/m VI · CosIng
 
 | Producten | Verboden (Annex II/III) | Zonder INCI | Conform |
 |---|---|---|---|---|
-| 6051 | 1875 | 3445 | 731 |
+| 6165 | 1874 | 3559 | 732 |
 
-## Bevindingen (1875)
+## Bevindingen (1874)
 
 ### 🔴 Teaology Cleansing Kit - Peptide Cleansing + Tea Glow Foam (SKU T50375)
 Merk: Teaology
@@ -15086,21 +15086,6 @@ Merk: Tigi
 - **ACID RED 33** · CAS 3567-66-6 · Annex III · 254 — List of substances which cosmetic products must not contain except subject to the restrictions laid down — 0.5 % · Hair dye substance in non-oxidative hair dye products (match via INCI)
 - **CI 19140 / ACID YELLOW 23** · CAS 1934-21-0 - 12225-21-7 · Annex III · 189 — List of substances which cosmetic products must not contain except subject to the restrictions laid down — 0.5% · Hair dye substance in non-oxidative hair dye products (match via INCI)
 
-### 🔴 TIGI BED HEAD Colour Goddess Shampoo 400ml (SKU 8432398)
-Merk: Tigi
-- **TITANIUM DIOXIDE** · CAS 13463-67-7/ 1317-70-0/ 1317-80-2 · Annex III · 321 — List of substances which cosmetic products must not contain except subject to the restrictions laid down — (a) 25 %;
-
-(b) 1,4 % for general consu­mers, and 1.1 % for  pro­fessional use. · (a) face  products in  loose powder form
-
-(b) hair aerosol spray pro­ducts
-
-(c) other products · a) (b) Only in the pigmentary form
-
-(c) Not to be used in applications that may lead to exposure of the end-user’s lungs b (match via INCI)
-- **ACID BLUE 9** · CAS 3844-45-9 - 2650-18-2 - 68921-42-6 · Annex III · 190 — List of substances which cosmetic products must not contain except subject to the restrictions laid down — 0.5% · Hair dye substance in non-oxidative hair dye products (match via INCI)
-- **ACID RED 33** · CAS 3567-66-6 · Annex III · 254 — List of substances which cosmetic products must not contain except subject to the restrictions laid down — 0.5 % · Hair dye substance in non-oxidative hair dye products (match via INCI)
-- **CI 19140 / ACID YELLOW 23** · CAS 1934-21-0 - 12225-21-7 · Annex III · 189 — List of substances which cosmetic products must not contain except subject to the restrictions laid down — 0.5% · Hair dye substance in non-oxidative hair dye products (match via INCI)
-
 ### 🔴 TIGI BED HEAD Control Freak Serum 255ml (SKU 8426496)
 Merk: Tigi
 - **Amyl cinnamal** · CAS 122-40-7 · Annex III · 67 — List of substances which cosmetic products must not contain except subject to the restrictions laid down — The presence of the substance must be indicated in the list of ingredients referred to in Article 19(1)g when its concentration exceeds: 
@@ -20948,12 +20933,6 @@ Merk: Debby
 - 0.01% in rinse-off products (match via INCI)
 - **ACID BLUE 9** · CAS 3844-45-9 - 2650-18-2 - 68921-42-6 · Annex III · 190 — List of substances which cosmetic products must not contain except subject to the restrictions laid down — 0.5% · Hair dye substance in non-oxidative hair dye products (match via INCI)
 
-### 🔴 Debby Kiss Me Lipstick (SKU 416848)
-Merk: Debby
-- **Limonene** · CAS 138-86-3/ 7705-14-8; 5989-27-5; 5989-54-8 · Annex III · 88 — List of substances which cosmetic products must not contain except subject to the restrictions laid down — The presence of the substance shall be indicated in the list of ingredients referred to in Article 19(1), point (g), when its concentration exceeds: — 0,001 % in leave-on products — 0,01 % in rinse-off products. The peroxide value for each substance shall be less than 20 mmoles/L (This limit applies (match via INCI)
-- **ACID BLUE 9** · CAS 3844-45-9 - 2650-18-2 - 68921-42-6 · Annex III · 190 — List of substances which cosmetic products must not contain except subject to the restrictions laid down — 0.5% · Hair dye substance in non-oxidative hair dye products (match via CI-nummer)
-- **CURRY RED** · CAS 25956-17-6 · Annex III · 191 — List of substances which cosmetic products must not contain except subject to the restrictions laid down — 0.4% · Hair dye substance in non-oxidative hair dye products (match via INCI)
-
 ### 🔴 Debby Lip Pencil Longlasting (SKU 806241)
 Merk: Debby
 - **TALC** · CAS 14807-96-6 · Annex III · 59 — List of substances which cosmetic products must not contain except subject to the restrictions laid down — (a) Powdery products intended to be used for children under 3 years of age
@@ -21020,7 +20999,7 @@ Merk: Debby
 - **TALC** · CAS 14807-96-6 · Annex III · 59 — List of substances which cosmetic products must not contain except subject to the restrictions laid down — (a) Powdery products intended to be used for children under 3 years of age
 (b) Other products (match via INCI)
 
-### 🔴 Debby Sun Experience Bronzing Powder (SKU 803149)
+### 🔴 Debby Sun Experience Bronzing Powder (SKU 803150)
 Merk: Debby
 - **TALC** · CAS 14807-96-6 · Annex III · 59 — List of substances which cosmetic products must not contain except subject to the restrictions laid down — (a) Powdery products intended to be used for children under 3 years of age
 (b) Other products (match via INCI)
@@ -25438,3 +25417,10 @@ Merk: Alfaparf
 - **Geraniol** · CAS 106-24-1 · Annex III · 78 — List of substances which cosmetic products must not contain except subject to the restrictions laid down — The presence of the substance must be indicated in the list of ingredients referred to in Article 19(1)g when its concentration exceeds: 
 - 0.001% in leave-on products
 - 0.01% in rinse-off products (match via INCI)
+
+### 🔴 ALFAPARF Pigments Cream (SKU PF031140)
+Merk: Alfaparf Color
+- **BASIC RED 51** · CAS 77061-58-6 · Annex III · 269 — List of substances which cosmetic products must not contain except subject to the restrictions laid down — (b) 1,0 % · (a) Hair dye substance in oxidative hair dye products
+(b) Hair dye substance in non-oxidatie hair dye products · (a) After mixing under oxidative conditions the maximum concentration applied to hair must not exceed 0,5 % (match via INCI)
+- **BASIC VIOLET 2** · CAS 3248-91-7 · Annex III · 278 — List of substances which cosmetic products must not contain except subject to the restrictions laid down — 0.5 % · a) Hair dye substance in oxidative hair dye products
+b) Hair dye substance in non-oxidative hair dye products · (a) After mixing under oxidative conditions the maximum concentration applied to hair must not exceed 1,0 % (match via INCI)

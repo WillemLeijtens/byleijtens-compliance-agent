@@ -1,13 +1,13 @@
 {
-  "lastScan": "2026-10-01T11:59:59.718Z",
+  "lastScan": "2026-11-01T12:14:02.852Z",
   "counts": {
-    "verboden": 1875,
-    "ok": 731,
-    "geen-inci": 3445,
-    "totaal": 6051
+    "verboden": 1874,
+    "ok": 732,
+    "geen-inci": 3559,
+    "totaal": 6165
   },
   "storeDomain": "leijtens.myshopify.com",
-  "shopifyTotalCount": 6051,
+  "shopifyTotalCount": 6165,
   "prohibitedList": {
     "count": 2346,
     "hash": "d7bb921e"
@@ -49359,64 +49359,6 @@
       ]
     },
     {
-      "id": "gid://shopify/Product/15252800110967",
-      "sku": "8432398",
-      "title": "TIGI BED HEAD Colour Goddess Shampoo 400ml",
-      "brand": "Tigi",
-      "image": "https://cdn.shopify.com/s/files/1/0946/5600/4471/files/BedHeadColourGoddessShampoo.jpg?v=1770374185",
-      "status": "verboden",
-      "hits": [
-        {
-          "inci": "TITANIUM DIOXIDE",
-          "cas": "13463-67-7/ 1317-70-0/ 1317-80-2",
-          "annex": "III",
-          "ref": "321",
-          "note": "(a) 25 %;\n\n(b) 1,4 % for general consu­mers, and 1.1 % for  pro­fessional use. · (a) face  products in  loose powder form\n\n(b) hair aerosol spray pro­ducts\n\n(c) other products · a) (b) Only in the pigmentary form\n\n(c) Not to be used in applications that may lead to exposure of the end-user’s lungs b",
-          "via": "INCI",
-          "soort": "beperkt",
-          "annexTitel": "List of substances which cosmetic products must not contain except subject to the restrictions laid down",
-          "ookIn": null
-        },
-        {
-          "inci": "ACID BLUE 9",
-          "cas": "3844-45-9 - 2650-18-2 - 68921-42-6",
-          "annex": "III",
-          "ref": "190",
-          "note": "0.5% · Hair dye substance in non-oxidative hair dye products",
-          "via": "INCI",
-          "soort": "beperkt",
-          "annexTitel": "List of substances which cosmetic products must not contain except subject to the restrictions laid down",
-          "ookIn": null
-        },
-        {
-          "inci": "ACID RED 33",
-          "cas": "3567-66-6",
-          "annex": "III",
-          "ref": "254",
-          "note": "0.5 % · Hair dye substance in non-oxidative hair dye products",
-          "via": "INCI",
-          "soort": "beperkt",
-          "annexTitel": "List of substances which cosmetic products must not contain except subject to the restrictions laid down",
-          "ookIn": [
-            "IV"
-          ]
-        },
-        {
-          "inci": "CI 19140 / ACID YELLOW 23",
-          "cas": "1934-21-0 - 12225-21-7",
-          "annex": "III",
-          "ref": "189",
-          "note": "0.5% · Hair dye substance in non-oxidative hair dye products",
-          "via": "INCI",
-          "soort": "beperkt",
-          "annexTitel": "List of substances which cosmetic products must not contain except subject to the restrictions laid down",
-          "ookIn": [
-            "IV"
-          ]
-        }
-      ]
-    },
-    {
       "id": "gid://shopify/Product/15252800176503",
       "sku": "8426496",
       "title": "TIGI BED HEAD Control Freak Serum 255ml",
@@ -73714,51 +73656,6 @@
       ]
     },
     {
-      "id": "gid://shopify/Product/15281730060663",
-      "sku": "416848",
-      "title": "Debby Kiss Me Lipstick",
-      "brand": "Debby",
-      "image": "https://cdn.shopify.com/s/files/1/0946/5600/4471/files/Debby_Kiss_Me_Lipstick_14_Vibrant_Magenta.jpg?v=1768231046",
-      "status": "verboden",
-      "hits": [
-        {
-          "inci": "Limonene",
-          "cas": "138-86-3/ 7705-14-8; 5989-27-5; 5989-54-8",
-          "annex": "III",
-          "ref": "88",
-          "note": "The presence of the substance shall be indicated in the list of ingredients referred to in Article 19(1), point (g), when its concentration exceeds: — 0,001 % in leave-on products — 0,01 % in rinse-off products. The peroxide value for each substance shall be less than 20 mmoles/L (This limit applies",
-          "via": "INCI",
-          "soort": "beperkt",
-          "annexTitel": "List of substances which cosmetic products must not contain except subject to the restrictions laid down",
-          "ookIn": null
-        },
-        {
-          "inci": "ACID BLUE 9",
-          "cas": "3844-45-9 - 2650-18-2 - 68921-42-6",
-          "annex": "III",
-          "ref": "190",
-          "note": "0.5% · Hair dye substance in non-oxidative hair dye products",
-          "via": "CI-nummer",
-          "soort": "beperkt",
-          "annexTitel": "List of substances which cosmetic products must not contain except subject to the restrictions laid down",
-          "ookIn": null
-        },
-        {
-          "inci": "CURRY RED",
-          "cas": "25956-17-6",
-          "annex": "III",
-          "ref": "191",
-          "note": "0.4% · Hair dye substance in non-oxidative hair dye products",
-          "via": "INCI",
-          "soort": "beperkt",
-          "annexTitel": "List of substances which cosmetic products must not contain except subject to the restrictions laid down",
-          "ookIn": [
-            "IV"
-          ]
-        }
-      ]
-    },
-    {
       "id": "gid://shopify/Product/15281730158967",
       "sku": "806241",
       "title": "Debby Lip Pencil Longlasting",
@@ -74033,7 +73930,7 @@
     },
     {
       "id": "gid://shopify/Product/15281730584951",
-      "sku": "803149",
+      "sku": "803150",
       "title": "Debby Sun Experience Bronzing Powder",
       "brand": "Debby",
       "image": "https://cdn.shopify.com/s/files/1/0946/5600/4471/files/Debby_Sun_Experience_Bronzing_Powder_05_49217567-9180-4030-bd99-6e10b50dee18.jpg?v=1768232826",
@@ -83283,7 +83180,7 @@
       "sku": "21934",
       "title": "Collistar Anti-Age Toning Lotion 250 ml",
       "brand": "Collistar",
-      "image": null,
+      "image": "https://cdn.shopify.com/s/files/1/0946/5600/4471/files/CollistarAnti-AgeToningLotion250ml.png?v=1792054734",
       "status": "verboden",
       "hits": [
         {
@@ -84441,7 +84338,7 @@
       "sku": "7007817",
       "title": "Collistar Anti-Water Thermal Talasso-Shower Oil 400 ml",
       "brand": "Collistar",
-      "image": null,
+      "image": "https://cdn.shopify.com/s/files/1/0946/5600/4471/files/8015150010566.jpg?v=1790859800",
       "status": "verboden",
       "hits": [
         {
@@ -84565,7 +84462,7 @@
       "sku": "7007828",
       "title": "Collistar Anti-Water Thermal Talasso-Scrub 600 ml",
       "brand": "Collistar",
-      "image": null,
+      "image": "https://cdn.shopify.com/s/files/1/0946/5600/4471/files/8015150010504_3_98f5a085-0589-47c0-81ea-b5f950200b57.jpg?v=1790859869",
       "status": "verboden",
       "hits": [
         {
@@ -84707,7 +84604,7 @@
       "sku": "7007827",
       "title": "Collistar Cryoactive Talasso-Scrub 600 ml",
       "brand": "Collistar",
-      "image": null,
+      "image": "https://cdn.shopify.com/s/files/1/0946/5600/4471/files/8015150010511_3_62bcffaf-2aa5-4653-81b4-5243be029412.jpg?v=1790859908",
       "status": "verboden",
       "hits": [
         {
@@ -92305,6 +92202,38 @@
           "annex": "III",
           "ref": "78",
           "note": "The presence of the substance must be indicated in the list of ingredients referred to in Article 19(1)g when its concentration exceeds: \n- 0.001% in leave-on products\n- 0.01% in rinse-off products",
+          "via": "INCI",
+          "soort": "beperkt",
+          "annexTitel": "List of substances which cosmetic products must not contain except subject to the restrictions laid down",
+          "ookIn": null
+        }
+      ]
+    },
+    {
+      "id": "gid://shopify/Product/15570918605175",
+      "sku": "PF031140",
+      "title": "ALFAPARF Pigments Cream",
+      "brand": "Alfaparf Color",
+      "image": "https://cdn.shopify.com/s/files/1/0946/5600/4471/files/ALFAPARF_Pigments_Cream_1.png?v=1791458650",
+      "status": "verboden",
+      "hits": [
+        {
+          "inci": "BASIC RED 51",
+          "cas": "77061-58-6",
+          "annex": "III",
+          "ref": "269",
+          "note": "(b) 1,0 % · (a) Hair dye substance in oxidative hair dye products\n(b) Hair dye substance in non-oxidatie hair dye products · (a) After mixing under oxidative conditions the maximum concentration applied to hair must not exceed 0,5 %",
+          "via": "INCI",
+          "soort": "beperkt",
+          "annexTitel": "List of substances which cosmetic products must not contain except subject to the restrictions laid down",
+          "ookIn": null
+        },
+        {
+          "inci": "BASIC VIOLET 2",
+          "cas": "3248-91-7",
+          "annex": "III",
+          "ref": "278",
+          "note": "0.5 % · a) Hair dye substance in oxidative hair dye products\nb) Hair dye substance in non-oxidative hair dye products · (a) After mixing under oxidative conditions the maximum concentration applied to hair must not exceed 1,0 %",
           "via": "INCI",
           "soort": "beperkt",
           "annexTitel": "List of substances which cosmetic products must not contain except subject to the restrictions laid down",
@@ -109588,7 +109517,7 @@
       "sku": "M028",
       "title": "Mavala Emery Boards (Nail Files) carded 8 pc",
       "brand": "Mavala",
-      "image": "https://cdn.shopify.com/s/files/1/0946/5600/4471/files/MavalaEmeryBoards_NailFiles_carded8pc.jpg?v=1770023043",
+      "image": "https://cdn.shopify.com/s/files/1/0946/5600/4471/files/MavalaEmeryBoards_NailFiles_carded8pc.png?v=1793088111",
       "status": "geen-inci",
       "hits": []
     },
@@ -129233,7 +129162,7 @@
     },
     {
       "id": "gid://shopify/Product/15252697284983",
-      "sku": "MDV000721",
+      "sku": "805326",
       "title": "Deborah Milano Nail & Cuticle Oil 8,5 ml",
       "brand": "Deborah Milano",
       "image": "https://cdn.shopify.com/s/files/1/0946/5600/4471/files/DeborahMilanoMilanoRedMatLipstick35_Wine_2.jpg?v=1768573894",
@@ -147524,64 +147453,6 @@
       "image": "https://cdn.shopify.com/s/files/1/0946/5600/4471/files/BedHeadColourGoddessConditioner_2.jpg?v=1770374337",
       "status": "verboden",
       "hits": [
-        {
-          "inci": "ACID BLUE 9",
-          "cas": "3844-45-9 - 2650-18-2 - 68921-42-6",
-          "annex": "III",
-          "ref": "190",
-          "note": "0.5% · Hair dye substance in non-oxidative hair dye products",
-          "via": "INCI",
-          "soort": "beperkt",
-          "annexTitel": "List of substances which cosmetic products must not contain except subject to the restrictions laid down",
-          "ookIn": null
-        },
-        {
-          "inci": "ACID RED 33",
-          "cas": "3567-66-6",
-          "annex": "III",
-          "ref": "254",
-          "note": "0.5 % · Hair dye substance in non-oxidative hair dye products",
-          "via": "INCI",
-          "soort": "beperkt",
-          "annexTitel": "List of substances which cosmetic products must not contain except subject to the restrictions laid down",
-          "ookIn": [
-            "IV"
-          ]
-        },
-        {
-          "inci": "CI 19140 / ACID YELLOW 23",
-          "cas": "1934-21-0 - 12225-21-7",
-          "annex": "III",
-          "ref": "189",
-          "note": "0.5% · Hair dye substance in non-oxidative hair dye products",
-          "via": "INCI",
-          "soort": "beperkt",
-          "annexTitel": "List of substances which cosmetic products must not contain except subject to the restrictions laid down",
-          "ookIn": [
-            "IV"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "gid://shopify/Product/15252800110967",
-      "sku": "8432398",
-      "title": "TIGI BED HEAD Colour Goddess Shampoo 400ml",
-      "brand": "Tigi",
-      "image": "https://cdn.shopify.com/s/files/1/0946/5600/4471/files/BedHeadColourGoddessShampoo.jpg?v=1770374185",
-      "status": "verboden",
-      "hits": [
-        {
-          "inci": "TITANIUM DIOXIDE",
-          "cas": "13463-67-7/ 1317-70-0/ 1317-80-2",
-          "annex": "III",
-          "ref": "321",
-          "note": "(a) 25 %;\n\n(b) 1,4 % for general consu­mers, and 1.1 % for  pro­fessional use. · (a) face  products in  loose powder form\n\n(b) hair aerosol spray pro­ducts\n\n(c) other products · a) (b) Only in the pigmentary form\n\n(c) Not to be used in applications that may lead to exposure of the end-user’s lungs b",
-          "via": "INCI",
-          "soort": "beperkt",
-          "annexTitel": "List of substances which cosmetic products must not contain except subject to the restrictions laid down",
-          "ookIn": null
-        },
         {
           "inci": "ACID BLUE 9",
           "cas": "3844-45-9 - 2650-18-2 - 68921-42-6",
@@ -179680,7 +179551,7 @@
     {
       "id": "gid://shopify/Product/15259458732407",
       "sku": "628889",
-      "title": "Tweezerman RETAIL COUNTER DISPLAY (30 ref) 1/2",
+      "title": "Tweezerman RETAIL HAKEN (30 ref) 1/2",
       "brand": "Tweezerman",
       "image": null,
       "status": "geen-inci",
@@ -188420,7 +188291,7 @@
     },
     {
       "id": "gid://shopify/Product/15281729110391",
-      "sku": "442564",
+      "sku": "442601",
       "title": "Debby 100% Clean Pencil Eyeshadow",
       "brand": "Debby",
       "image": "https://cdn.shopify.com/s/files/1/0946/5600/4471/files/Debby_100_Clean_Pencil_Eyeshadow_06_Light_Blue.jpg?v=1768224272",
@@ -188830,51 +188701,6 @@
       ]
     },
     {
-      "id": "gid://shopify/Product/15281730060663",
-      "sku": "416848",
-      "title": "Debby Kiss Me Lipstick",
-      "brand": "Debby",
-      "image": "https://cdn.shopify.com/s/files/1/0946/5600/4471/files/Debby_Kiss_Me_Lipstick_14_Vibrant_Magenta.jpg?v=1768231046",
-      "status": "verboden",
-      "hits": [
-        {
-          "inci": "Limonene",
-          "cas": "138-86-3/ 7705-14-8; 5989-27-5; 5989-54-8",
-          "annex": "III",
-          "ref": "88",
-          "note": "The presence of the substance shall be indicated in the list of ingredients referred to in Article 19(1), point (g), when its concentration exceeds: — 0,001 % in leave-on products — 0,01 % in rinse-off products. The peroxide value for each substance shall be less than 20 mmoles/L (This limit applies",
-          "via": "INCI",
-          "soort": "beperkt",
-          "annexTitel": "List of substances which cosmetic products must not contain except subject to the restrictions laid down",
-          "ookIn": null
-        },
-        {
-          "inci": "ACID BLUE 9",
-          "cas": "3844-45-9 - 2650-18-2 - 68921-42-6",
-          "annex": "III",
-          "ref": "190",
-          "note": "0.5% · Hair dye substance in non-oxidative hair dye products",
-          "via": "CI-nummer",
-          "soort": "beperkt",
-          "annexTitel": "List of substances which cosmetic products must not contain except subject to the restrictions laid down",
-          "ookIn": null
-        },
-        {
-          "inci": "CURRY RED",
-          "cas": "25956-17-6",
-          "annex": "III",
-          "ref": "191",
-          "note": "0.4% · Hair dye substance in non-oxidative hair dye products",
-          "via": "INCI",
-          "soort": "beperkt",
-          "annexTitel": "List of substances which cosmetic products must not contain except subject to the restrictions laid down",
-          "ookIn": [
-            "IV"
-          ]
-        }
-      ]
-    },
-    {
       "id": "gid://shopify/Product/15281730158967",
       "sku": "806241",
       "title": "Debby Lip Pencil Longlasting",
@@ -189185,7 +189011,7 @@
     },
     {
       "id": "gid://shopify/Product/15281730584951",
-      "sku": "803149",
+      "sku": "803150",
       "title": "Debby Sun Experience Bronzing Powder",
       "brand": "Debby",
       "image": "https://cdn.shopify.com/s/files/1/0946/5600/4471/files/Debby_Sun_Experience_Bronzing_Powder_05_49217567-9180-4030-bd99-6e10b50dee18.jpg?v=1768232826",
@@ -194426,7 +194252,7 @@
     },
     {
       "id": "gid://shopify/Product/15281738842487",
-      "sku": "ID0853",
+      "sku": "ID2269",
       "title": "Olivia Garden Fingerbrush Boar & nylon M",
       "brand": "Olivia Garden",
       "image": "https://cdn.shopify.com/s/files/1/0946/5600/4471/files/Fingerbrush_Boar_nylon_M_-_Lavender.jpg?v=1770303045",
@@ -200797,7 +200623,7 @@
       "id": "gid://shopify/Product/15487333728631",
       "sku": "484472",
       "title": "Deborah Milano Couvette City Lift Mascara + Like a Pro Lamin",
-      "brand": "deBBY",
+      "brand": "Deborah Milano",
       "image": null,
       "status": "geen-inci",
       "hits": []
@@ -203754,7 +203580,7 @@
       "sku": "21934",
       "title": "Collistar Anti-Age Toning Lotion 250 ml",
       "brand": "Collistar",
-      "image": null,
+      "image": "https://cdn.shopify.com/s/files/1/0946/5600/4471/files/CollistarAnti-AgeToningLotion250ml.png?v=1792054734",
       "status": "verboden",
       "hits": [
         {
@@ -203769,15 +203595,6 @@
           "ookIn": null
         }
       ]
-    },
-    {
-      "id": "gid://shopify/Product/15509509800311",
-      "sku": "21926",
-      "title": "Collistar Make-Up Removing Cleansing Balm 100 ml",
-      "brand": "Collistar",
-      "image": "https://cdn.shopify.com/s/files/1/0946/5600/4471/files/8015150219266.jpg?v=1790248718",
-      "status": "geen-inci",
-      "hits": []
     },
     {
       "id": "gid://shopify/Product/15509509964151",
@@ -205218,7 +205035,7 @@
       "sku": "7007817",
       "title": "Collistar Anti-Water Thermal Talasso-Shower Oil 400 ml",
       "brand": "Collistar",
-      "image": null,
+      "image": "https://cdn.shopify.com/s/files/1/0946/5600/4471/files/8015150010566.jpg?v=1790859800",
       "status": "verboden",
       "hits": [
         {
@@ -205342,7 +205159,7 @@
       "sku": "7007828",
       "title": "Collistar Anti-Water Thermal Talasso-Scrub 600 ml",
       "brand": "Collistar",
-      "image": null,
+      "image": "https://cdn.shopify.com/s/files/1/0946/5600/4471/files/8015150010504_3_98f5a085-0589-47c0-81ea-b5f950200b57.jpg?v=1790859869",
       "status": "verboden",
       "hits": [
         {
@@ -205484,7 +205301,7 @@
       "sku": "7007827",
       "title": "Collistar Cryoactive Talasso-Scrub 600 ml",
       "brand": "Collistar",
-      "image": null,
+      "image": "https://cdn.shopify.com/s/files/1/0946/5600/4471/files/8015150010511_3_62bcffaf-2aa5-4653-81b4-5243be029412.jpg?v=1790859908",
       "status": "verboden",
       "hits": [
         {
@@ -211755,7 +211572,7 @@
       "id": "gid://shopify/Product/15509524349303",
       "sku": "18906",
       "title": "Collistar NOT - Icy Patch 87 gr",
-      "brand": "BYLEIJTENS",
+      "brand": "Collistar",
       "image": "https://cdn.shopify.com/s/files/1/0946/5600/4471/files/8015150189064_Group.jpg?v=1790249748",
       "status": "geen-inci",
       "hits": []
@@ -213198,8 +213015,8 @@
       "id": "gid://shopify/Product/15509534802295",
       "sku": "7010113",
       "title": "Collistar Mascara Magnetico Black",
-      "brand": "BYLEIJTENS",
-      "image": null,
+      "brand": "Collistar",
+      "image": "https://cdn.shopify.com/s/files/1/0946/5600/4471/files/CollistarMascaraMagneticoBlack.png?v=1791459388",
       "status": "geen-inci",
       "hits": []
     },
@@ -216322,7 +216139,7 @@
     },
     {
       "id": "gid://shopify/Product/15537003364727",
-      "sku": "",
+      "sku": "498356",
       "title": "Deborah Milano NEW Milano Red Mat Lipstick 01, Cashmere Nude",
       "brand": "BYLEIJTENS",
       "image": null,
@@ -216331,7 +216148,7 @@
     },
     {
       "id": "gid://shopify/Product/15537003495799",
-      "sku": "",
+      "sku": "498646",
       "title": "Deborah Milano NEW Milano Red Mat Lipstick 02, Pinky Brown",
       "brand": "BYLEIJTENS",
       "image": null,
@@ -216340,7 +216157,7 @@
     },
     {
       "id": "gid://shopify/Product/15537003528567",
-      "sku": "",
+      "sku": "498653",
       "title": "Deborah Milano NEW Milano Red Mat Lipstick 03, Creamy Cocao",
       "brand": "BYLEIJTENS",
       "image": null,
@@ -216349,7 +216166,7 @@
     },
     {
       "id": "gid://shopify/Product/15537011065207",
-      "sku": "",
+      "sku": "498660",
       "title": "Deborah Milano NEW Milano Red Mat Lipstick 04, Espresso",
       "brand": "BYLEIJTENS",
       "image": null,
@@ -216358,7 +216175,7 @@
     },
     {
       "id": "gid://shopify/Product/15537011163511",
-      "sku": "",
+      "sku": "498677",
       "title": "Deborah Milano NEW Milano Red Mat Lipstick 05, Vintage Petal",
       "brand": "BYLEIJTENS",
       "image": null,
@@ -216367,7 +216184,7 @@
     },
     {
       "id": "gid://shopify/Product/15537011229047",
-      "sku": "",
+      "sku": "498684",
       "title": "Deborah Milano NEW Milano Red Mat Lipstick 06, First Kiss",
       "brand": "BYLEIJTENS",
       "image": null,
@@ -216376,7 +216193,7 @@
     },
     {
       "id": "gid://shopify/Product/15537011294583",
-      "sku": "",
+      "sku": "498691",
       "title": "Deborah Milano NEW Milano Red Mat Lipstick 07, Blushed Plum",
       "brand": "BYLEIJTENS",
       "image": null,
@@ -216385,7 +216202,7 @@
     },
     {
       "id": "gid://shopify/Product/15537011523959",
-      "sku": "",
+      "sku": "498707",
       "title": "Deborah Milano NEW Milano Red Mat Lipstick 08, Fearless Rose",
       "brand": "BYLEIJTENS",
       "image": null,
@@ -216394,7 +216211,7 @@
     },
     {
       "id": "gid://shopify/Product/15537014702455",
-      "sku": "",
+      "sku": "498516",
       "title": "Deborah Milano NEW Milano Red Mat Lipstick 09, Coral Bliss",
       "brand": "BYLEIJTENS",
       "image": null,
@@ -216403,7 +216220,7 @@
     },
     {
       "id": "gid://shopify/Product/15537014735223",
-      "sku": "",
+      "sku": "498721",
       "title": "Deborah Milano NEW Milano Red Mat Lipstick 10, Orange Muse",
       "brand": "BYLEIJTENS",
       "image": null,
@@ -216412,7 +216229,7 @@
     },
     {
       "id": "gid://shopify/Product/15537014866295",
-      "sku": "",
+      "sku": "498738",
       "title": "Deborah Milano NEW Milano Red Mat Lipstick 11, Pink Brick",
       "brand": "BYLEIJTENS",
       "image": null,
@@ -216421,7 +216238,7 @@
     },
     {
       "id": "gid://shopify/Product/15537014899063",
-      "sku": "",
+      "sku": "498745",
       "title": "Deborah Milano NEW Milano Red Mat Lipstick 12, Red Icon",
       "brand": "BYLEIJTENS",
       "image": null,
@@ -216430,7 +216247,7 @@
     },
     {
       "id": "gid://shopify/Product/15537014931831",
-      "sku": "",
+      "sku": "498752",
       "title": "Deborah Milano NEW Milano Red Mat Lipstick 13, Timeless Red",
       "brand": "BYLEIJTENS",
       "image": null,
@@ -216439,7 +216256,7 @@
     },
     {
       "id": "gid://shopify/Product/15537015062903",
-      "sku": "",
+      "sku": "498769",
       "title": "Deborah Milano NEW Milano Red Mat Lipstick 14, Berry Me",
       "brand": "BYLEIJTENS",
       "image": null,
@@ -216592,7 +216409,7 @@
     },
     {
       "id": "gid://shopify/Product/15537030005111",
-      "sku": "",
+      "sku": "484298",
       "title": "Deborah Milano Fillin' Good Eyeshadow 01",
       "brand": "BYLEIJTENS",
       "image": null,
@@ -216601,7 +216418,7 @@
     },
     {
       "id": "gid://shopify/Product/15537030103415",
-      "sku": "",
+      "sku": "484311",
       "title": "Deborah Milano Fillin' Good Eyeshadow 02",
       "brand": "BYLEIJTENS",
       "image": null,
@@ -216610,7 +216427,7 @@
     },
     {
       "id": "gid://shopify/Product/15537030136183",
-      "sku": "",
+      "sku": "484335",
       "title": "Deborah Milano Fillin' Good Eyeshadow 03",
       "brand": "BYLEIJTENS",
       "image": null,
@@ -216619,7 +216436,7 @@
     },
     {
       "id": "gid://shopify/Product/15537038852471",
-      "sku": "",
+      "sku": "499469",
       "title": "Deborah Milano Fillin' Good Eyeshadow 04",
       "brand": "BYLEIJTENS",
       "image": null,
@@ -216628,7 +216445,7 @@
     },
     {
       "id": "gid://shopify/Product/15537038983543",
-      "sku": "",
+      "sku": "499483",
       "title": "Deborah Milano Fillin' Good Eyeshadow 05",
       "brand": "BYLEIJTENS",
       "image": null,
@@ -216637,7 +216454,7 @@
     },
     {
       "id": "gid://shopify/Product/15537039081847",
-      "sku": "",
+      "sku": "499506",
       "title": "Deborah Milano Fillin' Good Eyeshadow 08",
       "brand": "BYLEIJTENS",
       "image": null,
@@ -216646,7 +216463,7 @@
     },
     {
       "id": "gid://shopify/Product/15537039180151",
-      "sku": "",
+      "sku": "499520",
       "title": "Deborah Milano Fillin' Good Eyeshadow 07",
       "brand": "BYLEIJTENS",
       "image": null,
@@ -216655,7 +216472,7 @@
     },
     {
       "id": "gid://shopify/Product/15537039245687",
-      "sku": "",
+      "sku": "501773",
       "title": "Deborah Milano Fillin' Good Eyeshadow 06",
       "brand": "BYLEIJTENS",
       "image": null,
@@ -216664,7 +216481,7 @@
     },
     {
       "id": "gid://shopify/Product/15537039343991",
-      "sku": "",
+      "sku": "501759",
       "title": "Deborah Milano Fillin' Good Eyeshadow 09",
       "brand": "BYLEIJTENS",
       "image": null,
@@ -216673,7 +216490,7 @@
     },
     {
       "id": "gid://shopify/Product/15537039507831",
-      "sku": "",
+      "sku": "501049",
       "title": "Deborah Milano Fillin' Good Eyeshadow 10",
       "brand": "BYLEIJTENS",
       "image": null,
@@ -216682,7 +216499,7 @@
     },
     {
       "id": "gid://shopify/Product/15537039573367",
-      "sku": "",
+      "sku": "501056",
       "title": "Deborah Milano Fillin' Good Eyeshadow 11",
       "brand": "BYLEIJTENS",
       "image": null,
@@ -216691,7 +216508,7 @@
     },
     {
       "id": "gid://shopify/Product/15537039638903",
-      "sku": "",
+      "sku": "501063",
       "title": "Deborah Milano Fillin' Good Eyeshadow 12",
       "brand": "BYLEIJTENS",
       "image": null,
@@ -216700,7 +216517,7 @@
     },
     {
       "id": "gid://shopify/Product/15537039769975",
-      "sku": "",
+      "sku": "501070",
       "title": "Deborah Milano Fillin' Good Eyeshadow 13",
       "brand": "BYLEIJTENS",
       "image": null,
@@ -216709,7 +216526,7 @@
     },
     {
       "id": "gid://shopify/Product/15537040294263",
-      "sku": "",
+      "sku": "501087",
       "title": "Deborah Milano Fillin' Good Eyeshadow 14",
       "brand": "BYLEIJTENS",
       "image": null,
@@ -216718,7 +216535,7 @@
     },
     {
       "id": "gid://shopify/Product/15537040359799",
-      "sku": "",
+      "sku": "501094",
       "title": "Deborah Milano Fillin' Good Eyeshadow 15",
       "brand": "BYLEIJTENS",
       "image": null,
@@ -216727,7 +216544,7 @@
     },
     {
       "id": "gid://shopify/Product/15537040425335",
-      "sku": "",
+      "sku": "501100",
       "title": "Deborah Milano Fillin' Good Eyeshadow 16",
       "brand": "BYLEIJTENS",
       "image": null,
@@ -216736,7 +216553,7 @@
     },
     {
       "id": "gid://shopify/Product/15537040523639",
-      "sku": "",
+      "sku": "501117",
       "title": "Deborah Milano Fillin' Good Eyeshadow 17",
       "brand": "BYLEIJTENS",
       "image": null,
@@ -216745,7 +216562,7 @@
     },
     {
       "id": "gid://shopify/Product/15537040556407",
-      "sku": "",
+      "sku": "501124",
       "title": "Deborah Milano Fillin' Good Eyeshadow 18",
       "brand": "BYLEIJTENS",
       "image": null,
@@ -216754,7 +216571,7 @@
     },
     {
       "id": "gid://shopify/Product/15537043276151",
-      "sku": "",
+      "sku": "501551",
       "title": "Deborah Milano Fillin' Good Eyeshadow 19",
       "brand": "BYLEIJTENS",
       "image": null,
@@ -216763,7 +216580,7 @@
     },
     {
       "id": "gid://shopify/Product/15537043407223",
-      "sku": "",
+      "sku": "501537",
       "title": "Deborah Milano Fillin' Good Eyeshadow 20",
       "brand": "BYLEIJTENS",
       "image": null,
@@ -216772,7 +216589,7 @@
     },
     {
       "id": "gid://shopify/Product/15537043571063",
-      "sku": "",
+      "sku": "501513",
       "title": "Deborah Milano Fillin' Good Eyeshadow 21",
       "brand": "BYLEIJTENS",
       "image": null,
@@ -216781,7 +216598,7 @@
     },
     {
       "id": "gid://shopify/Product/15537043603831",
-      "sku": "",
+      "sku": "499544",
       "title": "Deborah Milano Fillin' Good Eyeshadow 22",
       "brand": "BYLEIJTENS",
       "image": null,
@@ -216790,7 +216607,7 @@
     },
     {
       "id": "gid://shopify/Product/15537043636599",
-      "sku": "",
+      "sku": "501186",
       "title": "Deborah Milano Fillin' Good Eyeshadow 23",
       "brand": "BYLEIJTENS",
       "image": null,
@@ -216799,7 +216616,7 @@
     },
     {
       "id": "gid://shopify/Product/15537043702135",
-      "sku": "",
+      "sku": "499568",
       "title": "Deborah Milano Fillin' Good Eyeshadow 24",
       "brand": "BYLEIJTENS",
       "image": null,
@@ -216808,7 +216625,7 @@
     },
     {
       "id": "gid://shopify/Product/15537043767671",
-      "sku": "",
+      "sku": "501490",
       "title": "Deborah Milano Fillin' Good Eyeshadow 25",
       "brand": "BYLEIJTENS",
       "image": null,
@@ -216817,7 +216634,7 @@
     },
     {
       "id": "gid://shopify/Product/15537043833207",
-      "sku": "",
+      "sku": "499582",
       "title": "Deborah Milano Fillin' Good Eyeshadow 26",
       "brand": "BYLEIJTENS",
       "image": null,
@@ -216826,7 +216643,7 @@
     },
     {
       "id": "gid://shopify/Product/15537044259191",
-      "sku": "",
+      "sku": "500998",
       "title": "Deborah Milano Fillin' Good Eyeshadow 27",
       "brand": "BYLEIJTENS",
       "image": null,
@@ -216835,7 +216652,7 @@
     },
     {
       "id": "gid://shopify/Product/15537044423031",
-      "sku": "",
+      "sku": "501476",
       "title": "Deborah Milano Fillin' Good Eyeshadow 28",
       "brand": "BYLEIJTENS",
       "image": null,
@@ -216844,7 +216661,7 @@
     },
     {
       "id": "gid://shopify/Product/15537046028663",
-      "sku": "",
+      "sku": "484359",
       "title": "Deborah Milano TESTER Fillin' Good Eyeshadow 01",
       "brand": "BYLEIJTENS",
       "image": null,
@@ -216853,7 +216670,7 @@
     },
     {
       "id": "gid://shopify/Product/15537046061431",
-      "sku": "",
+      "sku": "501452",
       "title": "Deborah Milano TESTER Fillin' Good Eyeshadow 02",
       "brand": "BYLEIJTENS",
       "image": null,
@@ -216862,7 +216679,7 @@
     },
     {
       "id": "gid://shopify/Product/15537046159735",
-      "sku": "",
+      "sku": "484373",
       "title": "Deborah Milano TESTER Fillin' Good Eyeshadow 03",
       "brand": "BYLEIJTENS",
       "image": null,
@@ -216871,7 +216688,7 @@
     },
     {
       "id": "gid://shopify/Product/15537046192503",
-      "sku": "",
+      "sku": "484380",
       "title": "Deborah Milano TESTER Fillin' Good Eyeshadow 04",
       "brand": "BYLEIJTENS",
       "image": null,
@@ -216880,7 +216697,7 @@
     },
     {
       "id": "gid://shopify/Product/15537046258039",
-      "sku": "",
+      "sku": "501018",
       "title": "Deborah Milano TESTER Fillin' Good Eyeshadow 05",
       "brand": "BYLEIJTENS",
       "image": null,
@@ -216889,7 +216706,7 @@
     },
     {
       "id": "gid://shopify/Product/15537046290807",
-      "sku": "",
+      "sku": "501438",
       "title": "Deborah Milano TESTER Fillin' Good Eyeshadow 06",
       "brand": "BYLEIJTENS",
       "image": null,
@@ -216898,7 +216715,7 @@
     },
     {
       "id": "gid://shopify/Product/15537201185143",
-      "sku": "",
+      "sku": "501421",
       "title": "Deborah Milano TESTER Fillin' Good Eyeshadow 07",
       "brand": "BYLEIJTENS",
       "image": null,
@@ -216907,7 +216724,7 @@
     },
     {
       "id": "gid://shopify/Product/15537201316215",
-      "sku": "",
+      "sku": "501025",
       "title": "Deborah Milano TESTER Fillin' Good Eyeshadow 08",
       "brand": "BYLEIJTENS",
       "image": null,
@@ -216916,7 +216733,7 @@
     },
     {
       "id": "gid://shopify/Product/15537209180535",
-      "sku": "",
+      "sku": "501032",
       "title": "Deborah Milano TESTER Fillin' Good Eyeshadow 09",
       "brand": "BYLEIJTENS",
       "image": null,
@@ -216925,7 +216742,7 @@
     },
     {
       "id": "gid://shopify/Product/15537232642423",
-      "sku": "",
+      "sku": "501049",
       "title": "Deborah Milano TESTER Fillin' Good Eyeshadow 10",
       "brand": "BYLEIJTENS",
       "image": null,
@@ -216934,7 +216751,7 @@
     },
     {
       "id": "gid://shopify/Product/15537258627447",
-      "sku": "",
+      "sku": "501056",
       "title": "Deborah Milano TESTER Fillin' Good Eyeshadow 11",
       "brand": "BYLEIJTENS",
       "image": null,
@@ -216943,7 +216760,7 @@
     },
     {
       "id": "gid://shopify/Product/15537281597815",
-      "sku": "",
+      "sku": "501063",
       "title": "Deborah Milano TESTER Fillin' Good Eyeshadow 12",
       "brand": "BYLEIJTENS",
       "image": null,
@@ -216952,7 +216769,7 @@
     },
     {
       "id": "gid://shopify/Product/15537305420151",
-      "sku": "",
+      "sku": "501070",
       "title": "Deborah Milano TESTER Fillin' Good Eyeshadow 13",
       "brand": "BYLEIJTENS",
       "image": null,
@@ -216961,7 +216778,7 @@
     },
     {
       "id": "gid://shopify/Product/15537319313783",
-      "sku": "",
+      "sku": "501087",
       "title": "Deborah Milano TESTER Fillin' Good Eyeshadow 14",
       "brand": "BYLEIJTENS",
       "image": null,
@@ -216970,7 +216787,7 @@
     },
     {
       "id": "gid://shopify/Product/15537338384759",
-      "sku": "",
+      "sku": "501094",
       "title": "Deborah Milano TESTER Fillin' Good Eyeshadow 15",
       "brand": "BYLEIJTENS",
       "image": null,
@@ -216979,7 +216796,7 @@
     },
     {
       "id": "gid://shopify/Product/15537350312311",
-      "sku": "",
+      "sku": "501100",
       "title": "Deborah Milano TESTER Fillin' Good Eyeshadow 16",
       "brand": "BYLEIJTENS",
       "image": null,
@@ -216988,7 +216805,7 @@
     },
     {
       "id": "gid://shopify/Product/15537353654647",
-      "sku": "",
+      "sku": "501117",
       "title": "Deborah Milano TESTER Fillin' Good Eyeshadow 17",
       "brand": "BYLEIJTENS",
       "image": null,
@@ -216997,7 +216814,7 @@
     },
     {
       "id": "gid://shopify/Product/15537354146167",
-      "sku": "",
+      "sku": "501124",
       "title": "Deborah Milano TESTER Fillin' Good Eyeshadow 18",
       "brand": "BYLEIJTENS",
       "image": null,
@@ -217006,7 +216823,7 @@
     },
     {
       "id": "gid://shopify/Product/15537354473847",
-      "sku": "",
+      "sku": "501131",
       "title": "Deborah Milano TESTER Fillin' Good Eyeshadow 19",
       "brand": "BYLEIJTENS",
       "image": null,
@@ -217015,7 +216832,7 @@
     },
     {
       "id": "gid://shopify/Product/15537354539383",
-      "sku": "",
+      "sku": "501148",
       "title": "Deborah Milano TESTER Fillin' Good Eyeshadow 20",
       "brand": "BYLEIJTENS",
       "image": null,
@@ -217024,7 +216841,7 @@
     },
     {
       "id": "gid://shopify/Product/15537354604919",
-      "sku": "",
+      "sku": "501155",
       "title": "Deborah Milano TESTER Fillin' Good Eyeshadow 21",
       "brand": "BYLEIJTENS",
       "image": null,
@@ -217033,7 +216850,7 @@
     },
     {
       "id": "gid://shopify/Product/15537354637687",
-      "sku": "",
+      "sku": "501162",
       "title": "Deborah Milano TESTER Fillin' Good Eyeshadow 22",
       "brand": "BYLEIJTENS",
       "image": null,
@@ -217042,7 +216859,7 @@
     },
     {
       "id": "gid://shopify/Product/15537354670455",
-      "sku": "",
+      "sku": "501179",
       "title": "Deborah Milano TESTER Fillin' Good Eyeshadow 23",
       "brand": "BYLEIJTENS",
       "image": null,
@@ -217051,7 +216868,7 @@
     },
     {
       "id": "gid://shopify/Product/15537354735991",
-      "sku": "",
+      "sku": "501209",
       "title": "Deborah Milano TESTER Fillin' Good Eyeshadow 24",
       "brand": "BYLEIJTENS",
       "image": null,
@@ -217060,7 +216877,7 @@
     },
     {
       "id": "gid://shopify/Product/15537354801527",
-      "sku": "",
+      "sku": "501216",
       "title": "Deborah Milano TESTER Fillin' Good Eyeshadow 25",
       "brand": "BYLEIJTENS",
       "image": null,
@@ -217069,7 +216886,7 @@
     },
     {
       "id": "gid://shopify/Product/15537414603127",
-      "sku": "",
+      "sku": "501988",
       "title": "Deborah Milano TESTER Fillin' Good Eyeshadow 26",
       "brand": "BYLEIJTENS",
       "image": null,
@@ -217078,7 +216895,7 @@
     },
     {
       "id": "gid://shopify/Product/15537441046903",
-      "sku": "",
+      "sku": "501223",
       "title": "Deborah Milano TESTER Fillin' Good Eyeshadow 27",
       "brand": "BYLEIJTENS",
       "image": null,
@@ -217087,7 +216904,7 @@
     },
     {
       "id": "gid://shopify/Product/15537468637559",
-      "sku": "",
+      "sku": "501230",
       "title": "Deborah Milano TESTER Fillin' Good Eyeshadow 28",
       "brand": "BYLEIJTENS",
       "image": null,
@@ -217098,15 +216915,6 @@
       "id": "gid://shopify/Product/15537497375095",
       "sku": "484465",
       "title": "Deborah Milano COUVETTE Empty Refillable Eyeshadow Palette",
-      "brand": "Deborah Milano",
-      "image": null,
-      "status": "geen-inci",
-      "hits": []
-    },
-    {
-      "id": "gid://shopify/Product/15537507369335",
-      "sku": "501322",
-      "title": "Deborah Milano COUVETTE Fillin' Good Eyeshadows",
       "brand": "Deborah Milano",
       "image": null,
       "status": "geen-inci",
@@ -217422,7 +217230,7 @@
       "id": "gid://shopify/Product/15541695152503",
       "sku": "PF031127",
       "title": "ALFAPARF Pigments Liquid Red 90ml",
-      "brand": "BYLEIJTENS",
+      "brand": "Alfaparf",
       "image": null,
       "status": "geen-inci",
       "hits": []
@@ -217431,7 +217239,7 @@
       "id": "gid://shopify/Product/15541695218039",
       "sku": "PF031128",
       "title": "ALFAPARF Pigments Liquid Copper 90ml",
-      "brand": "BYLEIJTENS",
+      "brand": "Alfaparf",
       "image": null,
       "status": "geen-inci",
       "hits": []
@@ -217449,7 +217257,7 @@
       "id": "gid://shopify/Product/15541695611255",
       "sku": "PF031130",
       "title": "ALFAPARF Pigments Liquid Golden Mahogany 90ml",
-      "brand": "BYLEIJTENS",
+      "brand": "Alfaparf",
       "image": null,
       "status": "geen-inci",
       "hits": []
@@ -217512,7 +217320,7 @@
       "id": "gid://shopify/Product/15541699117431",
       "sku": "PF031137",
       "title": "ALFAPARF Pigments Liquid Rose Copper 90ml",
-      "brand": "BYLEIJTENS",
+      "brand": "Alfaparf",
       "image": null,
       "status": "geen-inci",
       "hits": []
@@ -217528,9 +217336,9 @@
     },
     {
       "id": "gid://shopify/Product/15541701116279",
-      "sku": "",
+      "sku": "PF031139",
       "title": "ALFAPARF Pigments Liquid Pearl 90ml",
-      "brand": "BYLEIJTENS",
+      "brand": "Alfaparf",
       "image": null,
       "status": "geen-inci",
       "hits": []
@@ -217539,15 +217347,6 @@
       "id": "gid://shopify/Product/15541702918519",
       "sku": "PF031140",
       "title": "ALFAPARF Pigments Cream Velvet Magenta 90ml",
-      "brand": "Alfaparf Color",
-      "image": null,
-      "status": "geen-inci",
-      "hits": []
-    },
-    {
-      "id": "gid://shopify/Product/15541703016823",
-      "sku": "PF031141",
-      "title": "ALFAPARF Pigments Cream Astral Purple 90ml",
       "brand": "Alfaparf Color",
       "image": null,
       "status": "geen-inci",
@@ -217592,8 +217391,8 @@
     {
       "id": "gid://shopify/Product/15541714649463",
       "sku": "PF031146",
-      "title": "ALFAPARF Pigments Base 250ml",
-      "brand": "BYLEIJTENS",
+      "title": "ALFAPARF Pigments Colour Lab 250ml",
+      "brand": "Alfaparf",
       "image": null,
       "status": "geen-inci",
       "hits": []
@@ -217602,7 +217401,7 @@
       "id": "gid://shopify/Product/15541716943223",
       "sku": "PP034688",
       "title": "ALFAPARF Pigments Color Chart",
-      "brand": "BYLEIJTENS",
+      "brand": "Alfaparf",
       "image": null,
       "status": "geen-inci",
       "hits": []
@@ -217611,7 +217410,7 @@
       "id": "gid://shopify/Product/15541717008759",
       "sku": "PP034690",
       "title": "ALFAPARF Pigments Technical Poster",
-      "brand": "BYLEIJTENS",
+      "brand": "Alfaparf",
       "image": null,
       "status": "geen-inci",
       "hits": []
@@ -217619,8 +217418,8 @@
     {
       "id": "gid://shopify/Product/15541717270903",
       "sku": "PP034693",
-      "title": "ALFAPARF Pigments Cap",
-      "brand": "BYLEIJTENS",
+      "title": "ALFAPARF Creative Foil",
+      "brand": "Alfaparf",
       "image": null,
       "status": "geen-inci",
       "hits": []
@@ -217629,7 +217428,7 @@
       "id": "gid://shopify/Product/15541717565815",
       "sku": "PP034698",
       "title": "ALFAPARF Pigments Presentoir 2026",
-      "brand": "BYLEIJTENS",
+      "brand": "Alfaparf",
       "image": null,
       "status": "geen-inci",
       "hits": []
@@ -217936,7 +217735,7 @@
       "sku": "28535",
       "title": "Collistar Uomo Anti-Age Energizing Cream-Gel 50 ml",
       "brand": "Collistar",
-      "image": null,
+      "image": "https://cdn.shopify.com/s/files/1/0946/5600/4471/files/8015150285353_GROUP.jpg?v=1790860003",
       "status": "geen-inci",
       "hits": []
     },
@@ -218561,33 +218360,6 @@
       "title": "Collistar SAMPLE (10 st) Magic Drops Glow",
       "brand": "Collistar",
       "image": "https://cdn.shopify.com/s/files/1/0946/5600/4471/files/SAMPLE.png?v=1777986140",
-      "status": "geen-inci",
-      "hits": []
-    },
-    {
-      "id": "gid://shopify/Product/15548075508087",
-      "sku": "68535",
-      "title": "Collistar TESTER Uomo Anti-Age Energizing Cream-Gel",
-      "brand": "Collistar",
-      "image": null,
-      "status": "geen-inci",
-      "hits": []
-    },
-    {
-      "id": "gid://shopify/Product/15548075671927",
-      "sku": "4501265",
-      "title": "Collistar SAMPLE (10 st) Uomo Anti-Age Energizing Cream-Gel",
-      "brand": "Collistar",
-      "image": "https://cdn.shopify.com/s/files/1/0946/5600/4471/files/SAMPLE.jpg?v=1777985877",
-      "status": "geen-inci",
-      "hits": []
-    },
-    {
-      "id": "gid://shopify/Product/15548075802999",
-      "sku": "68536",
-      "title": "Collistar TESTER Uomo Anti-Wrinkle Revitalizing Cream",
-      "brand": "Collistar",
-      "image": null,
       "status": "geen-inci",
       "hits": []
     },
@@ -221984,7 +221756,7 @@
     {
       "id": "gid://shopify/Product/15561391341943",
       "sku": "7009394",
-      "title": "Collistar Drops in Cream Hyaluronic Acid 30 ml",
+      "title": "Collistar Attivi Puri Drops in Cream Hyaluronic Acid 30 ml",
       "brand": "Collistar",
       "image": "https://cdn.shopify.com/s/files/1/0946/5600/4471/files/8015150014670_Group.jpg?v=1790691527",
       "status": "geen-inci",
@@ -221993,7 +221765,7 @@
     {
       "id": "gid://shopify/Product/15561396027767",
       "sku": "7009395",
-      "title": "Collistar Drops in Cream Collagen 30 ml",
+      "title": "Collistar Attivi Puri Drops in Cream Collagen 30 ml",
       "brand": "Collistar",
       "image": "https://cdn.shopify.com/s/files/1/0946/5600/4471/files/8015150014663_Group.jpg?v=1790691513",
       "status": "geen-inci",
@@ -222002,7 +221774,7 @@
     {
       "id": "gid://shopify/Product/15561396060535",
       "sku": "7009366",
-      "title": "Collistar Drops in Cream Salicylic Acid 30 ml",
+      "title": "Collistar Attivi Puri Drops in Cream Salicylic Acid 30 ml",
       "brand": "Collistar",
       "image": "https://cdn.shopify.com/s/files/1/0946/5600/4471/files/8015150014632_Group.jpg?v=1790691266",
       "status": "geen-inci",
@@ -222011,7 +221783,7 @@
     {
       "id": "gid://shopify/Product/15561396126071",
       "sku": "7009401",
-      "title": "Collistar Drops in Cream Vitamin C 30 ml",
+      "title": "Collistar Attivi Puri Drops in Cream Vitamin C 30 ml",
       "brand": "Collistar",
       "image": "https://cdn.shopify.com/s/files/1/0946/5600/4471/files/8015150014649_Group.jpg?v=1790691346",
       "status": "geen-inci",
@@ -222020,7 +221792,7 @@
     {
       "id": "gid://shopify/Product/15561396191607",
       "sku": "7009397",
-      "title": "Collistar Drops in Cream Mulitpeptides 30 ml",
+      "title": "Collistar Attivi Puri Drops in Cream Mulitpeptides 30 ml",
       "brand": "Collistar",
       "image": "https://cdn.shopify.com/s/files/1/0946/5600/4471/files/8015150014656_Group.jpg?v=1790691460",
       "status": "geen-inci",
@@ -222029,7 +221801,7 @@
     {
       "id": "gid://shopify/Product/15561396322679",
       "sku": "7009637",
-      "title": "Collistar Eye Contour Hyaluronic Acid 15 ml",
+      "title": "Collistar Attivi Puri Eye Contour Hyaluronic Acid 15 ml",
       "brand": "Collistar",
       "image": "https://cdn.shopify.com/s/files/1/0946/5600/4471/files/8015150015219_2.jpg?v=1790691622",
       "status": "geen-inci",
@@ -222038,7 +221810,7 @@
     {
       "id": "gid://shopify/Product/15561396355447",
       "sku": "7009638",
-      "title": "Collistar Lip Plumper Collagen 10 ml",
+      "title": "Collistar Attivi Puri Lip Plumper Collagen 10 ml",
       "brand": "Collistar",
       "image": "https://cdn.shopify.com/s/files/1/0946/5600/4471/files/8015150015226_2.jpg?v=1790691689",
       "status": "geen-inci",
@@ -222047,7 +221819,7 @@
     {
       "id": "gid://shopify/Product/15561396486519",
       "sku": "7009639",
-      "title": "Collistar Lotion Salicylic Acid 100 ml",
+      "title": "Collistar Attivi Puri Lotion Salicylic Acid 100 ml",
       "brand": "Collistar",
       "image": "https://cdn.shopify.com/s/files/1/0946/5600/4471/files/8015150014618.jpg?v=1790691246",
       "status": "geen-inci",
@@ -222056,7 +221828,7 @@
     {
       "id": "gid://shopify/Product/15561396519287",
       "sku": "7009640",
-      "title": "Collistar Eye Contour Vitamin C 15 ml",
+      "title": "Collistar Attivi Puri Eye Contour Vitamin C 15 ml",
       "brand": "Collistar",
       "image": "https://cdn.shopify.com/s/files/1/0946/5600/4471/files/8015150015233_2.jpg?v=1790691717",
       "status": "geen-inci",
@@ -222065,7 +221837,7 @@
     {
       "id": "gid://shopify/Product/15561396617591",
       "sku": "7009598",
-      "title": "Collistar Filler Pen Multipeptides 2,5 ml",
+      "title": "Collistar Attivi Puri Filler Pen Multipeptides 2,5 ml",
       "brand": "Collistar",
       "image": "https://cdn.shopify.com/s/files/1/0946/5600/4471/files/8015150015240_2.jpg?v=1790691759",
       "status": "geen-inci",
@@ -222074,7 +221846,7 @@
     {
       "id": "gid://shopify/Product/15561398813047",
       "sku": "4503423",
-      "title": "Collistar TESTER Drops in Cream Collagen 30 ml",
+      "title": "Collistar TESTER Attivi Puri Drops in Cream Collagen 30 ml",
       "brand": "Collistar",
       "image": "https://cdn.shopify.com/s/files/1/0946/5600/4471/files/8015150014663_Group.jpg?v=1790691513",
       "status": "geen-inci",
@@ -222083,7 +221855,7 @@
     {
       "id": "gid://shopify/Product/15561402909047",
       "sku": "4503413",
-      "title": "Collistar TESTER Drops in Cream Hyaluronic Acid 30 ml",
+      "title": "Collistar TESTER Attivi Puri Drops in Cream Hyaluronic Acid 30 ml",
       "brand": "Collistar",
       "image": "https://cdn.shopify.com/s/files/1/0946/5600/4471/files/8015150014670_Group.jpg?v=1790691527",
       "status": "geen-inci",
@@ -222092,7 +221864,7 @@
     {
       "id": "gid://shopify/Product/15561403007351",
       "sku": "4503433",
-      "title": "Collistar TESTER Drops in Cream Vitamin C 30 ml",
+      "title": "Collistar TESTER Attivi Puri Drops in Cream Vitamin C 30 ml",
       "brand": "Collistar",
       "image": "https://cdn.shopify.com/s/files/1/0946/5600/4471/files/8015150014649_Group.jpg?v=1790691346",
       "status": "geen-inci",
@@ -222101,7 +221873,7 @@
     {
       "id": "gid://shopify/Product/15561403138423",
       "sku": "4503424",
-      "title": "Collistar TESTER Drops in Cream Multipeptides 30 ml",
+      "title": "Collistar TESTER Attivi Puri Drops in Cream Multipeptides 30 ml",
       "brand": "Collistar",
       "image": "https://cdn.shopify.com/s/files/1/0946/5600/4471/files/8015150014656_Group.jpg?v=1790691460",
       "status": "geen-inci",
@@ -222110,7 +221882,7 @@
     {
       "id": "gid://shopify/Product/15561403531639",
       "sku": "4503432",
-      "title": "Collistar TESTER Drops in Cream Salicylic Acid 30 ml",
+      "title": "Collistar TESTER Attivi Puri Drops in Cream Salicylic Acid 30 ml",
       "brand": "Collistar",
       "image": "https://cdn.shopify.com/s/files/1/0946/5600/4471/files/8015150014632_Group.jpg?v=1790691266",
       "status": "geen-inci",
@@ -222119,7 +221891,7 @@
     {
       "id": "gid://shopify/Product/15561403629943",
       "sku": "4503435",
-      "title": "Collistar TESTER Eye Contour Hyaluronic Acid 15 ml",
+      "title": "Collistar TESTER Attivi Puri Eye Contour Hyaluronic Acid 15 ml",
       "brand": "Collistar",
       "image": "https://cdn.shopify.com/s/files/1/0946/5600/4471/files/8015150015219_af044f46-5354-4a54-b52e-26b40c858bc1.jpg?v=1790747926",
       "status": "geen-inci",
@@ -222128,7 +221900,7 @@
     {
       "id": "gid://shopify/Product/15561403728247",
       "sku": "4503436",
-      "title": "Collistar TESTER Eye Contour Vitamin C 15 ml",
+      "title": "Collistar TESTER Attivi Puri Eye Contour Vitamin C 15 ml",
       "brand": "Collistar",
       "image": "https://cdn.shopify.com/s/files/1/0946/5600/4471/files/8015150015233_3bbb5204-e2a5-485e-9da0-98e9eae03c2d.jpg?v=1790747859",
       "status": "geen-inci",
@@ -222194,6 +221966,1127 @@
       "title": "Collistar SAMPLE (10 st) Eye Contour Vitamin C 1,5 ml",
       "brand": "Collistar",
       "image": "https://cdn.shopify.com/s/files/1/0946/5600/4471/files/SAMPLE.jpg?v=1777985877",
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15565202850167",
+      "sku": "10E56529",
+      "title": "DR IE Liquid Eyeliner Pencil Black",
+      "brand": "Dr Irena Eris",
+      "image": "https://cdn.shopify.com/s/files/1/0946/5600/4471/files/DRIELiquidEyelinerPencilBlack.png?v=1791179786",
+      "status": "ok",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15566917402999",
+      "sku": "469-6055",
+      "title": "NEUMA Volume Holiday Cylinder 2026",
+      "brand": "Neuma",
+      "image": "https://cdn.shopify.com/s/files/1/0946/5600/4471/files/Moistureduokitalfaparf_2_0cc1cb6e-7ddd-4eae-bf9b-f85cee37c59d.png?v=1791281006",
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15566917435767",
+      "sku": "469-6053",
+      "title": "NEUMA Re Neu Holiday Cylinder 2026",
+      "brand": "Collistar",
+      "image": "https://cdn.shopify.com/s/files/1/0946/5600/4471/files/NEUMAReNeuHolidayCylinder2026.png?v=1791280870",
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15566917468535",
+      "sku": "469-6054",
+      "title": "NEUMA Moisture Holiday Cylinder 2026",
+      "brand": "Neuma",
+      "image": "https://cdn.shopify.com/s/files/1/0946/5600/4471/files/NEUMAMoistureHolidayCylinder2026.png?v=1791280626",
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15568723476855",
+      "sku": "434408",
+      "title": "PURA TESTER BB Cream Bio 05",
+      "brand": "Formula Pura",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15568723837303",
+      "sku": "434392",
+      "title": "PURA TESTER BB Cream Bio 04",
+      "brand": "Formula Pura",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15568724066679",
+      "sku": "434385",
+      "title": "PURA TESTER BB Cream Bio 03",
+      "brand": "Formula Pura",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15568724427127",
+      "sku": "434378",
+      "title": "PURA TESTER BB Cream Bio 02",
+      "brand": "Formula Pura",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15568724787575",
+      "sku": "434248",
+      "title": "PURA TESTER BB Cream Bio 01",
+      "brand": "Formula Pura",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15570663670135",
+      "sku": "LMDDDSET1",
+      "title": "LABEL.M Mini Discovery Set Diamond Dust",
+      "brand": "Label.M",
+      "image": "https://cdn.shopify.com/s/files/1/0946/5600/4471/files/LABEL.MMiniDiscoverySetDiamondDust_e3434177-4c27-40d9-a516-40c7b6b0b008.png?v=1793178818",
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15570689818999",
+      "sku": "LMROCKC01",
+      "title": "LABEL.M Mini Radiance Oil Keychain",
+      "brand": "Label.M",
+      "image": "https://cdn.shopify.com/s/files/1/0946/5600/4471/files/LABEL.MMiniRadianceOilKeychain.png?v=1793177666",
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15570918605175",
+      "sku": "PF031140",
+      "title": "ALFAPARF Pigments Cream",
+      "brand": "Alfaparf Color",
+      "image": "https://cdn.shopify.com/s/files/1/0946/5600/4471/files/ALFAPARF_Pigments_Cream_1.png?v=1791458650",
+      "status": "verboden",
+      "hits": [
+        {
+          "inci": "BASIC RED 51",
+          "cas": "77061-58-6",
+          "annex": "III",
+          "ref": "269",
+          "note": "(b) 1,0 % · (a) Hair dye substance in oxidative hair dye products\n(b) Hair dye substance in non-oxidatie hair dye products · (a) After mixing under oxidative conditions the maximum concentration applied to hair must not exceed 0,5 %",
+          "via": "INCI",
+          "soort": "beperkt",
+          "annexTitel": "List of substances which cosmetic products must not contain except subject to the restrictions laid down",
+          "ookIn": null
+        },
+        {
+          "inci": "BASIC VIOLET 2",
+          "cas": "3248-91-7",
+          "annex": "III",
+          "ref": "278",
+          "note": "0.5 % · a) Hair dye substance in oxidative hair dye products\nb) Hair dye substance in non-oxidative hair dye products · (a) After mixing under oxidative conditions the maximum concentration applied to hair must not exceed 1,0 %",
+          "via": "INCI",
+          "soort": "beperkt",
+          "annexTitel": "List of substances which cosmetic products must not contain except subject to the restrictions laid down",
+          "ookIn": null
+        }
+      ]
+    },
+    {
+      "id": "gid://shopify/Product/15572166345079",
+      "sku": "PP035379",
+      "title": "ALFAPARF SDL Moisture Mask Sachets 10pcs",
+      "brand": "BYLEIJTENS",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15572166508919",
+      "sku": "PP035378",
+      "title": "ALFAPARF SDL Moisture Shampoo Sachets 10pcs",
+      "brand": "BYLEIJTENS",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15572166672759",
+      "sku": "PP035377",
+      "title": "ALFAPARF SDL Diamond Mask Sachets 10pcs",
+      "brand": "BYLEIJTENS",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15572166836599",
+      "sku": "PP035376",
+      "title": "ALFAPARF SDL Diamond Shampoo sachets 10pcs",
+      "brand": "BYLEIJTENS",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15573826273655",
+      "sku": "241145",
+      "title": "DR IE VITACERIC Revitalizing & Moist. Day Cream 50ml NEW",
+      "brand": "BYLEIJTENS",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15573851767159",
+      "sku": "241657",
+      "title": "DR IE VITACERIC Flawless Matte Finish Day Serum 30 ml NEW",
+      "brand": "BYLEIJTENS",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15573866643831",
+      "sku": "555280",
+      "title": "DR IE AUTHORITY Supreme Age Delaying Night Care 50 ml NEW",
+      "brand": "BYLEIJTENS",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15573980774775",
+      "sku": "618889",
+      "title": "Tweezerman STUDIO LINE TRAYS FLOOR DISPLAY 2021 (10 st) 2/2",
+      "brand": "Tweezerman",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15573981561207",
+      "sku": "608889",
+      "title": "Tweezerman FLOOR DISPLAY (studio & retail) (60 ref) 1/2",
+      "brand": "Tweezerman",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15574556705143",
+      "sku": "PF029670",
+      "title": "ALFAPARF Lights Co Glow Shampoo 1000ml",
+      "brand": "Alfaparf",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15574556737911",
+      "sku": "PF029669",
+      "title": "ALFAPARF Lights Co Glow Shampoo 250ml",
+      "brand": "Alfaparf",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15574567682423",
+      "sku": "PF029673",
+      "title": "ALFAPARF Lights Co Glow Mask 200ml",
+      "brand": "Alfaparf",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15574567715191",
+      "sku": "PF029672",
+      "title": "ALFAPARF Lights Co Glow Dual Conditioner 1000ml",
+      "brand": "Alfaparf",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15574567780727",
+      "sku": "PF029677",
+      "title": "ALFAPARF Lights Co Nourish Shampoo 250ml",
+      "brand": "Alfaparf",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15574567813495",
+      "sku": "PF029675",
+      "title": "ALFAPARF Lights Co Essential Shine Serum 12x13ml",
+      "brand": "Alfaparf",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15574567846263",
+      "sku": "PF029676",
+      "title": "ALFAPARF Lights Co Shine Drops 12x13ml",
+      "brand": "Alfaparf",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15574567911799",
+      "sku": "PF029674",
+      "title": "ALFAPARF Lights Co Glow Mask 500ml",
+      "brand": "Alfaparf",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15574567944567",
+      "sku": "PF029671",
+      "title": "ALFAPARF Lights Co Glow Dual Conditioner 200ml",
+      "brand": "Alfaparf",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15574571975031",
+      "sku": "PF029678",
+      "title": "ALFAPARF Lights Co Nourish Shampoo 1000ml",
+      "brand": "Alfaparf",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15574572335479",
+      "sku": "PF029679",
+      "title": "ALFAPARF Lights Co Nourish Dual Conditioner 200ml",
+      "brand": "Alfaparf",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15574572401015",
+      "sku": "PF029682",
+      "title": "ALFAPARF Lights Co Nourish Mask 500ml",
+      "brand": "Alfaparf",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15574572433783",
+      "sku": "PF029684",
+      "title": "ALFAPARF Lights Co Nutri-Luxe Oil 100ml",
+      "brand": "Alfaparf",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15574572466551",
+      "sku": "PF029681",
+      "title": "ALFAPARF Lights Co Nourish Mask 200ml",
+      "brand": "Alfaparf",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15574572499319",
+      "sku": "PF029683",
+      "title": "ALFAPARF Lights Co Essential Nourish Serum 6x13ml",
+      "brand": "Alfaparf",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15574572532087",
+      "sku": "PF029680",
+      "title": "ALFAPARF Lights Co Nourish Dual Conditioner 1000ml",
+      "brand": "Alfaparf",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15574572663159",
+      "sku": "PF029685",
+      "title": "ALFAPARF Lights Co Rescue Shampoo 250ml",
+      "brand": "Alfaparf",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15574574006647",
+      "sku": "PF029686",
+      "title": "ALFAPARF Lights Co Rescue Shampoo 1000ml",
+      "brand": "Alfaparf",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15574574236023",
+      "sku": "PF029691",
+      "title": "ALFAPARF Lights Co Glow Kit 2025",
+      "brand": "Alfaparf",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15574574268791",
+      "sku": "PF029689",
+      "title": "ALFAPARF Lights Co Essential Bonding Serum 6x13ml",
+      "brand": "Alfaparf",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15574574334327",
+      "sku": "PF029687",
+      "title": "ALFAPARF Lights Co Bond Rescue Mask 200ml",
+      "brand": "Alfaparf",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15574574367095",
+      "sku": "PF029690",
+      "title": "ALFAPARF Lights Co Bond Protection Cream 125ml",
+      "brand": "Alfaparf",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15574574498167",
+      "sku": "PF029688",
+      "title": "ALFAPARF Lights Co Bond Rescue Mask 500ml",
+      "brand": "Alfaparf",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15574574694775",
+      "sku": "PF029692",
+      "title": "ALFAPARF Lights Co Nourish Kit 2025",
+      "brand": "Alfaparf",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15574578823543",
+      "sku": "PF029693",
+      "title": "ALFAPARF Lights Co Rescue Kit 2025",
+      "brand": "Alfaparf",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15574578889079",
+      "sku": "PF030374",
+      "title": "ALFAPARF Lights Co Nourish Hand Cream 50ml",
+      "brand": "Alfaparf",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15574596321655",
+      "sku": "PP032597",
+      "title": "ALFAPARF Lights Co Salon Sticker",
+      "brand": "Alfaparf",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15574596387191",
+      "sku": "PP032599",
+      "title": "ALFAPARF Lights Co Counter Display",
+      "brand": "Alfaparf",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15574596452727",
+      "sku": "PP032606",
+      "title": "ALFAPARF Lights Co Backwash",
+      "brand": "Alfaparf",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15574596551031",
+      "sku": "PP032629",
+      "title": "ALFAPARF Lights Co Hair Brushes Kit 3pcs",
+      "brand": "Alfaparf",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15574608773495",
+      "sku": "PP032632",
+      "title": "ALFAPARF Lights Co Application Brush",
+      "brand": "Alfaparf",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15574609428855",
+      "sku": "PP032631",
+      "title": "ALFAPARF Lights Co Salon Bowl",
+      "brand": "Alfaparf",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15574609822071",
+      "sku": "PP032633",
+      "title": "ALFAPARF Lights Co Spatula",
+      "brand": "Alfaparf",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15574610084215",
+      "sku": "PP035051",
+      "title": "ALFAPARF Lights Co Scalp Cleansing Brush 2026",
+      "brand": "Alfaparf",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15574610280823",
+      "sku": "K93118",
+      "title": "Collistar GT Frame Empty Nude (1/4)",
+      "brand": "Collistar",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15574626992503",
+      "sku": "PP035057",
+      "title": "ALFAPARF Lights Co Display Kit Step EN 4pcs",
+      "brand": "Alfaparf",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15574627058039",
+      "sku": "PP032641",
+      "title": "ALFAPARF APMP-SDL Shopper 2025 20pcs",
+      "brand": "BYLEIJTENS",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15574627385719",
+      "sku": "PP032600",
+      "title": "ALFAPARF Lights Co Floor Display",
+      "brand": "Alfaparf",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15574627615095",
+      "sku": "K90821",
+      "title": "Collistar TRAY Visual Plate Holder",
+      "brand": "Collistar",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15574636921207",
+      "sku": "K93019",
+      "title": "Collistar TRAY Educational Foundation Impeccabile 12 x 24",
+      "brand": "Collistar",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15574659760503",
+      "sku": "4502743",
+      "title": "Collistar 1/2 TRAY Educational LIFT HD+ Foundation",
+      "brand": "Collistar",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15574659858807",
+      "sku": "K93041",
+      "title": "Collistar 1/2 TRAY Educational Gocce Magiche",
+      "brand": "Collistar",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15574659957111",
+      "sku": "K93131",
+      "title": "Collistar 1/2 TRAY Gocce Magiche (Magic Drops)",
+      "brand": "Collistar",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15574660710775",
+      "sku": "4502876",
+      "title": "Collistar 1/2 TRAY Factise Bronzing Powder Magica",
+      "brand": "Collistar",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15574664511863",
+      "sku": "K93104",
+      "title": "Collistar TRAY Impeccable Maxi Blush (4 cavities)",
+      "brand": "Collistar",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15574672769399",
+      "sku": "K93102",
+      "title": "Collistar 1/2 TRAY Factise Impeccable",
+      "brand": "Collistar",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15574675784055",
+      "sku": "K90863",
+      "title": "Collistar 1/2 COVER TRAY Black (12 x 12)",
+      "brand": "Collistar",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15574681583991",
+      "sku": "K93133",
+      "title": "Collistar COVER TRAY Black BREED (84 x 12)",
+      "brand": "Collistar",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15574821699959",
+      "sku": "4502867",
+      "title": "Collistar TRANFORMER Cubes Open Sell 2025",
+      "brand": "Collistar",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15574847390071",
+      "sku": "4501125",
+      "title": "Collistar Single CUBE Open Sell",
+      "brand": "Collistar",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15574847684983",
+      "sku": "K91015",
+      "title": "Collistar Double CUBE Open Sell",
+      "brand": "Collistar",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15575310532983",
+      "sku": "4503098",
+      "title": "Collistar SHELF GLORIFIER Body",
+      "brand": "Collistar",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15575319544183",
+      "sku": "",
+      "title": "Lights Co Startpakket",
+      "brand": "Alfaparf",
+      "image": "https://cdn.shopify.com/s/files/1/0946/5600/4471/files/APMP_LightsCo_BrandTopview1256_HQ_preview.png?v=1791971864",
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15575320789367",
+      "sku": "",
+      "title": "Lights Co Marketing/essential  pakket",
+      "brand": "Alfaparf",
+      "image": "https://cdn.shopify.com/s/files/1/0946/5600/4471/files/exposalone0003_preview.png?v=1791971882",
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15575469949303",
+      "sku": "92091003",
+      "title": "Mavala KIT Mini Color 003 Paris & 033 Las Vegas",
+      "brand": "BYLEIJTENS",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15575471161719",
+      "sku": "92091056",
+      "title": "Mavala KIT Mini Color 056 Riga & 396 Velvet",
+      "brand": "BYLEIJTENS",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15575476896119",
+      "sku": "92091500640",
+      "title": "Mavala KIT Cuticle Care Routine",
+      "brand": "BYLEIJTENS",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15575674388855",
+      "sku": "300089",
+      "title": "Collistar WOBBLER New Attivi Puri",
+      "brand": "Collistar",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15576318050679",
+      "sku": "",
+      "title": "Collistar Attivi Puri Startpakket A",
+      "brand": "Collistar",
+      "image": "https://cdn.shopify.com/s/files/1/0946/5600/4471/files/1_39de0dc1-cccf-47da-aef2-af09cbdcff37.png?v=1792409703",
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15576330961271",
+      "sku": "",
+      "title": "Collistar Attivi Puri Startpakket B",
+      "brand": "Collistar",
+      "image": "https://cdn.shopify.com/s/files/1/0946/5600/4471/files/2_88cd8863-991e-4540-ae80-c1a3f41e17f4.png?v=1792409693",
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15576375099767",
+      "sku": "",
+      "title": "Collistar Attivi Puri Startpakket C",
+      "brand": "Collistar",
+      "image": "https://cdn.shopify.com/s/files/1/0946/5600/4471/files/3_1d4d3123-6903-4b50-b643-25cec251f522.png?v=1792409682",
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15583787352439",
+      "sku": "90090623001",
+      "title": "Mavala High Shine Buffer",
+      "brand": "BYLEIJTENS",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15585971994999",
+      "sku": "",
+      "title": "Debby Glossy Vibes Lipgloss 01",
+      "brand": "BYLEIJTENS",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15585972027767",
+      "sku": "",
+      "title": "Debby Glossy Vibes Lipgloss 01",
+      "brand": "BYLEIJTENS",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15585978220919",
+      "sku": "506136",
+      "title": "Debby Glossy Vibes Lipgloss 01, Transparent",
+      "brand": "BYLEIJTENS",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15585978581367",
+      "sku": "506150",
+      "title": "Debby Glossy Vibes Lipgloss 02, Chrystal White",
+      "brand": "BYLEIJTENS",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15585978810743",
+      "sku": "506174",
+      "title": "Debby Glossy Vibes Lipgloss 03, Magic Holo",
+      "brand": "BYLEIJTENS",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15585979007351",
+      "sku": "506204",
+      "title": "Debby Glossy Vibes Lipgloss 04, Sparkling Pink",
+      "brand": "BYLEIJTENS",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15585979138423",
+      "sku": "506228",
+      "title": "Debby Glossy Vibes Lipgloss 05, Soft Pink",
+      "brand": "BYLEIJTENS",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15585979269495",
+      "sku": "506242",
+      "title": "Debby Glossy Vibes Lipgloss 06, Peachy Rose",
+      "brand": "BYLEIJTENS",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15585979367799",
+      "sku": "506266",
+      "title": "Debby Glossy Vibes Lipgloss 07, Vintage Rose",
+      "brand": "BYLEIJTENS",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15585979466103",
+      "sku": "506280",
+      "title": "Debby Glossy Vibes Lipgloss 08, Crazy Fuchsia",
+      "brand": "BYLEIJTENS",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15585979662711",
+      "sku": "506303",
+      "title": "Debby Glossy Vibes Lipgloss 09, Stardust Nude",
+      "brand": "BYLEIJTENS",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15585979826551",
+      "sku": "506327",
+      "title": "Debby Glossy Vibes Lipgloss 10, Caramel Brown",
+      "brand": "BYLEIJTENS",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15585979957623",
+      "sku": "506433",
+      "title": "Debby TESTER Glossy Vibes Lipgloss 01",
+      "brand": "BYLEIJTENS",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15585980154231",
+      "sku": "506440",
+      "title": "Debby TESTER Glossy Vibes Lipgloss 02",
+      "brand": "BYLEIJTENS",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15585980350839",
+      "sku": "506457",
+      "title": "Debby TESTER Glossy Vibes Lipgloss 03",
+      "brand": "BYLEIJTENS",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15585989296503",
+      "sku": "506464",
+      "title": "Debby TESTER Glossy Vibes Lipgloss 04",
+      "brand": "BYLEIJTENS",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15585989427575",
+      "sku": "506471",
+      "title": "Debby TESTER Glossy Vibes Lipgloss 05",
+      "brand": "BYLEIJTENS",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15585989624183",
+      "sku": "506495",
+      "title": "Debby TESTER Glossy Vibes Lipgloss 06",
+      "brand": "BYLEIJTENS",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15585989820791",
+      "sku": "506501",
+      "title": "Debby TESTER Glossy Vibes Lipgloss 07",
+      "brand": "BYLEIJTENS",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15585989984631",
+      "sku": "506518",
+      "title": "Debby TESTER Glossy Vibes Lipgloss 08",
+      "brand": "BYLEIJTENS",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15585990181239",
+      "sku": "506525",
+      "title": "Debby TESTER Glossy Vibes Lipgloss 09",
+      "brand": "BYLEIJTENS",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15585990312311",
+      "sku": "506532",
+      "title": "Debby TESTER Glossy Vibes Lipgloss 10",
+      "brand": "BYLEIJTENS",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15585990410615",
+      "sku": "507010",
+      "title": "Debby COUVETTE Glossy Vibes Lipgloss",
+      "brand": "BYLEIJTENS",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15586551791991",
+      "sku": "",
+      "title": "Alfaparf Pigments TRY ME KIT",
+      "brand": "Alfaparf Color",
+      "image": "https://cdn.shopify.com/s/files/1/0946/5600/4471/files/Scherm_afbeelding2026-10-28om10.43.26.png?v=1793181115",
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15588069343607",
+      "sku": "",
+      "title": "LABEL.M Mini Radiance Oil Keychain 6 st bundelkorting",
+      "brand": "Label.M",
+      "image": "https://cdn.shopify.com/s/files/1/0946/5600/4471/files/LABEL.MMiniRadianceOilKeychain.png?v=1793177666",
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15588091560311",
+      "sku": "PF031141",
+      "title": "ALFAPARF Pigments Cream Astral Purple 90ml",
+      "brand": "Alfaparf Color",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15588114137463",
+      "sku": "",
+      "title": "Alfaparf Pigments Lover Kit",
+      "brand": "Alfaparf Color",
+      "image": "https://cdn.shopify.com/s/files/1/0946/5600/4471/files/Professionelepigmenteninkleurenglans.png?v=1793182526",
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15588146282871",
+      "sku": "25999",
+      "title": "Bjorn Axen POS Small Bag",
+      "brand": "Bjorn Axen",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15588947460471",
+      "sku": "803134",
+      "title": "Debby Gel Play Top Coat",
+      "brand": "BYLEIJTENS",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15588947493239",
+      "sku": "379211",
+      "title": "Debby Cover & Perfect Fluid Foundation 2.3, Camu",
+      "brand": "BYLEIJTENS",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15588947591543",
+      "sku": "379174",
+      "title": "Debby Mat & Perfect Fluid Foundation 1.5",
+      "brand": "BYLEIJTENS",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15588947657079",
+      "sku": "379303",
+      "title": "Debby TESTER Mat & Perfect Fluid Foundation 1.5",
+      "brand": "BYLEIJTENS",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15588951949687",
+      "sku": "379334",
+      "title": "Debby TESTER Cover & Perfect Fluid Foundation 2.3",
+      "brand": "BYLEIJTENS",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15588951982455",
+      "sku": "490251",
+      "title": "Debby Hardening Nail Polish",
+      "brand": "BYLEIJTENS",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15588952015223",
+      "sku": "490275",
+      "title": "Debby Strenghening Nail Polish",
+      "brand": "BYLEIJTENS",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15588952080759",
+      "sku": "490312",
+      "title": "Debby Two-Phase Oil for Nail and Cuticles",
+      "brand": "BYLEIJTENS",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15588952146295",
+      "sku": "490299",
+      "title": "Debby 7-in-1 Multi-Action Enamel",
+      "brand": "BYLEIJTENS",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15589502517623",
+      "sku": "7008394",
+      "title": "Collistar Protective Drops SPF50 10 ml",
+      "brand": "BYLEIJTENS",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15589502714231",
+      "sku": "7008393",
+      "title": "Collistar Face Magic Drops 10 ml",
+      "brand": "BYLEIJTENS",
+      "image": null,
       "status": "geen-inci",
       "hits": []
     }
