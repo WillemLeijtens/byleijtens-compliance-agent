@@ -1,12 +1,12 @@
-# Compliance-scan — 2026-11-01
+# Compliance-scan — 2026-12-02
 
 EU Verordening (EG) 1223/2009 · Annex II t/m VI · CosIng
 
 | Producten | Verboden (Annex II/III) | Zonder INCI | Conform |
 |---|---|---|---|---|
-| 6165 | 1874 | 3559 | 732 |
+| 6279 | 1876 | 3673 | 730 |
 
-## Bevindingen (1874)
+## Bevindingen (1876)
 
 ### 🔴 Teaology Cleansing Kit - Peptide Cleansing + Tea Glow Foam (SKU T50375)
 Merk: Teaology
@@ -1103,7 +1103,7 @@ Merk: Alfaparf
 - 0.01% in rinse-off products (match via INCI)
 - **Limonene** · CAS 138-86-3/ 7705-14-8; 5989-27-5; 5989-54-8 · Annex III · 88 — List of substances which cosmetic products must not contain except subject to the restrictions laid down — The presence of the substance shall be indicated in the list of ingredients referred to in Article 19(1), point (g), when its concentration exceeds: — 0,001 % in leave-on products — 0,01 % in rinse-off products. The peroxide value for each substance shall be less than 20 mmoles/L (This limit applies (match via INCI)
 
-### 🔴 ALPAPARF Lisse Design KT Maintenance Shampoo 250ml (SKU PF023347)
+### 🔴 ALPAPARF Lisse Design KT Maintenance Shampoo (SKU PF023347)
 Merk: Alfaparf
 - **BENZYL ALCOHOL** · CAS 100-51-6 · Annex III · 45 — List of substances which cosmetic products must not contain except subject to the restrictions laid down — (a) Solvent
 (b) Fragrance/ aromatic compositions/ their raw materials · For purposes other than inhibiting the development of microorganisms in the product. This purpose has to be apparent from the presentation of the product. The presence of the substance shall be indicated in the list of ingredien (match via INCI)
@@ -11347,6 +11347,11 @@ Merk: Teaology
 - **Limonene** · CAS 138-86-3/ 7705-14-8; 5989-27-5; 5989-54-8 · Annex III · 88 — List of substances which cosmetic products must not contain except subject to the restrictions laid down — The presence of the substance shall be indicated in the list of ingredients referred to in Article 19(1), point (g), when its concentration exceeds: — 0,001 % in leave-on products — 0,01 % in rinse-off products. The peroxide value for each substance shall be less than 20 mmoles/L (This limit applies (match via INCI)
 - **Jasminum Grandiflorum Flower Extract** · CAS 84776-64-7/ 90045-94-6/ 8022-96-6/ 8024-43-9 90045-94-6 · Annex III · 357 — List of substances which cosmetic products must not contain except subject to the restrictions laid down — The presence of the substance or substances shall be indicated as ‘Jasmine Oil/Extract’ in the list of ingredients referred to in Article 19(1), point (g), when the concentration of the substance or substances exceeds: — 0,001 % in leave-on products — 0,01 % in rinse-off products (match via INCI)
 
+### 🔴 Bjorn Axen Anti-Frizz Smooth Milk 150 ml (SKU 15117)
+Merk: Bjorn Axen
+- **Linalyl Acetate** · CAS 115-95-7 · Annex III · 337 — List of substances which cosmetic products must not contain except subject to the restrictions laid down — The presence of the substance shall be indicated in the list of ingredients referred to in Article 19(1), point (g), when its concentration exceeds: — 0,001 % in leave-on products — 0,01 % in rinse-off products. (match via INCI)
+- **Trimethylcyclopentenyl Methylisopentenol** · CAS 67801-20-1 · Annex III · 339 — List of substances which cosmetic products must not contain except subject to the restrictions laid down — The presence of the substance shall be indicated in the list of ingredients referred to in Article 19(1), point (g), when its concentration exceeds: — 0,001 % in leave-on products — 0,01 % in rinse-off products. (match via INCI)
+
 ### 🔴 Bjorn Axen Cool Blonde Coloring Silver Shampoo 250 ml (geen SKU)
 Merk: Bjorn Axen
 - **ACID VIOLET 43** · CAS 4430-18-6 · Annex III · 291 — List of substances which cosmetic products must not contain except subject to the restrictions laid down — 0,5 % · Hair dye substance in non-oxidative hair dye products (match via INCI)
@@ -12065,6 +12070,8 @@ Merk: Bjorn Axen
 Not to be used in preparations for children under  (match via INCI)
 - **Mentha Piperita Oil** · CAS 8006-90-4/ 84082-70-2 · Annex III · 361 — List of substances which cosmetic products must not contain except subject to the restrictions laid down — The presence of the substance shall be indicated in the list of ingredients referred to in Article 19(1), point (g), when its concentration exceeds: — 0,001 % in leave-on products — 0,01 % in rinse-off products. (match via INCI)
 - **Menthol** · CAS 89-78-1 / 1490-04-6 / 2216-51-5 / 15356-60-2 · Annex III · 338 — List of substances which cosmetic products must not contain except subject to the restrictions laid down — The presence of the substance shall be indicated in the list of ingredients referred to in Article 19(1), point (g), when its concentration exceeds: — 0,001 % in leave-on products — 0,01 % in rinse-off products. (match via INCI)
+- **Limonene** · CAS 138-86-3/ 7705-14-8; 5989-27-5; 5989-54-8 · Annex III · 88 — List of substances which cosmetic products must not contain except subject to the restrictions laid down — The presence of the substance shall be indicated in the list of ingredients referred to in Article 19(1), point (g), when its concentration exceeds: — 0,001 % in leave-on products — 0,01 % in rinse-off products. The peroxide value for each substance shall be less than 20 mmoles/L (This limit applies (match via INCI)
+- **Beta- Caryophyllene** · CAS 87-44-5 · Annex III · 332 — List of substances which cosmetic products must not contain except subject to the restrictions laid down — The presence of the substance shall be indicated in the list of ingredients referred to in Article 19(1), point (g), when its concentration exceeds: — 0,001 % in leave-on products — 0,01 % in rinse-off products. (match via INCI)
 
 ### 🔴 Bjorn Axen Matt Wax Strong Hold 80 ml (SKU 16030)
 Merk: Bjorn Axen
@@ -12432,6 +12439,10 @@ Merk: Mavala
 - **Limonene** · CAS 138-86-3/ 7705-14-8; 5989-27-5; 5989-54-8 · Annex III · 88 — List of substances which cosmetic products must not contain except subject to the restrictions laid down — The presence of the substance shall be indicated in the list of ingredients referred to in Article 19(1), point (g), when its concentration exceeds: — 0,001 % in leave-on products — 0,01 % in rinse-off products. The peroxide value for each substance shall be less than 20 mmoles/L (This limit applies (match via INCI)
 - **CI 19140 / ACID YELLOW 23** · CAS 1934-21-0 - 12225-21-7 · Annex III · 189 — List of substances which cosmetic products must not contain except subject to the restrictions laid down — 0.5% · Hair dye substance in non-oxidative hair dye products (match via INCI)
 - **ACID BLUE 9** · CAS 3844-45-9 - 2650-18-2 - 68921-42-6 · Annex III · 190 — List of substances which cosmetic products must not contain except subject to the restrictions laid down — 0.5% · Hair dye substance in non-oxidative hair dye products (match via INCI)
+
+### 🔴 Bjorn Axen Moisture Hair Mask 200 ml (SKU 15086)
+Merk: Bjorn Axen
+- **Tetramethyl acetyloctahydronaphthalenes** · CAS 54464-57-2/ 54464-59-4/ 68155-66-8/ 68155-67-9/ · Annex III · 344 — List of substances which cosmetic products must not contain except subject to the restrictions laid down — The presence of the substance shall be indicated in the list of ingredients referred to in Article 19(1), point (g), when its concentration exceeds: — 0,001 % in leave-on products — 0,01 % in rinse-off products. (match via INCI)
 
 ### 🔴 Deborah Milano NEW 24Ore Perfect Foundation 01, Fair (geen SKU)
 Merk: Deborah Milano
@@ -20775,6 +20786,20 @@ Merk: Bjorn Axen
 ### 🔴 Bjorn Axen Cool Blonde Coloring Silver Shampoo (SKU 15106)
 Merk: Bjorn Axen
 - **ACID VIOLET 43** · CAS 4430-18-6 · Annex III · 291 — List of substances which cosmetic products must not contain except subject to the restrictions laid down — 0,5 % · Hair dye substance in non-oxidative hair dye products (match via INCI)
+- **Tetramethyl acetyloctahydronaphthalenes** · CAS 54464-57-2/ 54464-59-4/ 68155-66-8/ 68155-67-9/ · Annex III · 344 — List of substances which cosmetic products must not contain except subject to the restrictions laid down — The presence of the substance shall be indicated in the list of ingredients referred to in Article 19(1), point (g), when its concentration exceeds: — 0,001 % in leave-on products — 0,01 % in rinse-off products. (match via INCI)
+- **Linalyl Acetate** · CAS 115-95-7 · Annex III · 337 — List of substances which cosmetic products must not contain except subject to the restrictions laid down — The presence of the substance shall be indicated in the list of ingredients referred to in Article 19(1), point (g), when its concentration exceeds: — 0,001 % in leave-on products — 0,01 % in rinse-off products. (match via INCI)
+- **Limonene** · CAS 138-86-3/ 7705-14-8; 5989-27-5; 5989-54-8 · Annex III · 88 — List of substances which cosmetic products must not contain except subject to the restrictions laid down — The presence of the substance shall be indicated in the list of ingredients referred to in Article 19(1), point (g), when its concentration exceeds: — 0,001 % in leave-on products — 0,01 % in rinse-off products. The peroxide value for each substance shall be less than 20 mmoles/L (This limit applies (match via INCI)
+- **ALPHA-ISOMETHYL IONONE** · CAS 127-51-5 · Annex III · 90 — List of substances which cosmetic products must not contain except subject to the restrictions laid down — The presence of the substance must be indicated in the list of ingredients referred to in Article 19(1)g when its concentration exceeds: 
+- 0.001% in leave-on products
+- 0.01% in rinse-off products (match via INCI)
+- **Linalool** · CAS 78-70-6 · Annex III · 84 — List of substances which cosmetic products must not contain except subject to the restrictions laid down — The presence of the substance must be indicated in the list of ingredients referred to in Article 19(1)g when its concentration exceeds: 
+- 0.001% in leave-on products
+- 0.01% in rinse-off products (match via INCI)
+- **HEXYL CINNAMAL** · CAS 101-86-0 · Annex III · 87 — List of substances which cosmetic products must not contain except subject to the restrictions laid down — The presence of the substance must be indicated in the list of ingredients referred to in Article 19(1)g when its concentration exceeds: 
+- 0.001% in leave-on products
+- 0.01% in rinse-off products (match via INCI)
+- **IMPERATORIN (9-(3-METHYLBUT-2-ENYLOXY)FURO[3,2-G]CHROMEN-7-ONE)** · CAS 298-81-7 / 484-20-8 / 3902-71-4 · Annex II · 358 — List of substances prohibited in cosmetic products — Alleen onder voorwaarde: Furocoumarines (e.g. trioxysalen (INN), 8-methoxypsoralen, 5-methoxypsoralen) except for normal content in natural essences used. In sun protection and in bronzing products, furocoumarines shall be below 1 mg/kg (match via INCI)
+- **Eucalyptus Globulus Leaf Oil** · CAS 97926-40-4/ 8000-48-4; 8000-48-4 · Annex III · 355 — List of substances which cosmetic products must not contain except subject to the restrictions laid down — The presence of the substance or substances shall be indicated as ‘Eucalyptus Globulus Oil’ in the list of ingredients referred to in Article 19(1), point (g), when the concentration of the substance or substances exceeds: — 0,001 % in leave-on products — 0,01 % in rinse-off products. (match via INCI)
 
 ### 🔴 Bjorn Axen Curl Conditioner (SKU 15129)
 Merk: Bjorn Axen
@@ -20809,6 +20834,10 @@ Merk: Bjorn Axen
 - **Pogostemon Cablin Oil** · CAS 8014-09-3/ 84238-39-1 · Annex III · 365 — List of substances which cosmetic products must not contain except subject to the restrictions laid down — The presence of the substance shall be indicated in the list of ingredients referred to in Article 19(1), point (g), when its concentration exceeds: — 0,001 % in leave-on products — 0,01 % in rinse-off products. (match via INCI)
 
 ### 🔴 Bjorn Axen Moisture Conditioner (SKU 15091)
+Merk: Bjorn Axen
+- **Tetramethyl acetyloctahydronaphthalenes** · CAS 54464-57-2/ 54464-59-4/ 68155-66-8/ 68155-67-9/ · Annex III · 344 — List of substances which cosmetic products must not contain except subject to the restrictions laid down — The presence of the substance shall be indicated in the list of ingredients referred to in Article 19(1), point (g), when its concentration exceeds: — 0,001 % in leave-on products — 0,01 % in rinse-off products. (match via INCI)
+
+### 🔴 Bjorn Axen Moisture Shampoo (SKU 15090)
 Merk: Bjorn Axen
 - **Tetramethyl acetyloctahydronaphthalenes** · CAS 54464-57-2/ 54464-59-4/ 68155-66-8/ 68155-67-9/ · Annex III · 344 — List of substances which cosmetic products must not contain except subject to the restrictions laid down — The presence of the substance shall be indicated in the list of ingredients referred to in Article 19(1), point (g), when its concentration exceeds: — 0,001 % in leave-on products — 0,01 % in rinse-off products. (match via INCI)
 
@@ -21516,7 +21545,7 @@ Merk: Dr Irena Eris
 (b) Other products (match via INCI)
 - **CI 19140 / ACID YELLOW 23** · CAS 1934-21-0 - 12225-21-7 · Annex III · 189 — List of substances which cosmetic products must not contain except subject to the restrictions laid down — 0.5% · Hair dye substance in non-oxidative hair dye products (match via INCI)
 
-### 🔴 DR IE Waterproof Tinted Moisturizer BB 30 ml SPF50 10 (SKU 1056791)
+### 🔴 DR IE Waterproof Tinted Moisturizer BB 30 ml SPF50 (SKU 1056791)
 Merk: Dr Irena Eris
 - **TITANIUM DIOXIDE** · CAS 13463-67-7/ 1317-70-0/ 1317-80-2 · Annex III · 321 — List of substances which cosmetic products must not contain except subject to the restrictions laid down — (a) 25 %;
 
@@ -24483,29 +24512,6 @@ Merk: Collistar
 - **Isoeugenyl Acetate** · CAS 93-29-8 · Annex III · 370 — List of substances which cosmetic products must not contain except subject to the restrictions laid down — The presence of the substance shall be indicated in the list of ingredients referred to in Article 19(1), point (g), when its concentration exceeds: — 0,001 % in leave-on products — 0,01 % in rinse-off products. (match via INCI)
 - **Linalyl Acetate** · CAS 115-95-7 · Annex III · 337 — List of substances which cosmetic products must not contain except subject to the restrictions laid down — The presence of the substance shall be indicated in the list of ingredients referred to in Article 19(1), point (g), when its concentration exceeds: — 0,001 % in leave-on products — 0,01 % in rinse-off products. (match via INCI)
 - **Pogostemon Cablin Oil** · CAS 8014-09-3/ 84238-39-1 · Annex III · 365 — List of substances which cosmetic products must not contain except subject to the restrictions laid down — The presence of the substance shall be indicated in the list of ingredients referred to in Article 19(1), point (g), when its concentration exceeds: — 0,001 % in leave-on products — 0,01 % in rinse-off products. (match via INCI)
-
-### 🔴 Collistar Protective Oil Coloured Hair 100 ml (SKU 7005234)
-Merk: Collistar
-- **BENZYL ALCOHOL** · CAS 100-51-6 · Annex III · 45 — List of substances which cosmetic products must not contain except subject to the restrictions laid down — (a) Solvent
-(b) Fragrance/ aromatic compositions/ their raw materials · For purposes other than inhibiting the development of microorganisms in the product. This purpose has to be apparent from the presentation of the product. The presence of the substance shall be indicated in the list of ingredien (match via INCI)
-- **Benzyl salicylate** · CAS 118-58-1 · Annex III · 75 — List of substances which cosmetic products must not contain except subject to the restrictions laid down — (a) 4 %
-(b) 0,5 %
-(c) 1,3 %
-(d) 0,5 %
-(e) 0,5 %
-(f) 0,7 %
-(g) 0,2 %
-(h) 0,004 % 
-(i) 0,91 % · (a) Fragrance products (hydroalcoholic and non-hydroalcoholic, spray and non-spray)
-(b) Rinse-off skin and hair products (except shower gel/bath products)
-(c) Shower gel/bath products
-(d) Leave-on skin and  (match via INCI)
-- **Linalool** · CAS 78-70-6 · Annex III · 84 — List of substances which cosmetic products must not contain except subject to the restrictions laid down — The presence of the substance must be indicated in the list of ingredients referred to in Article 19(1)g when its concentration exceeds: 
-- 0.001% in leave-on products
-- 0.01% in rinse-off products (match via INCI)
-- **Dimethyl Phenethyl Acetate** · CAS 151-05-3 · Annex III · 334 — List of substances which cosmetic products must not contain except subject to the restrictions laid down — The presence of the substance shall be indicated in the list of ingredients referred to in Article 19(1), point (g), when its concentration exceeds: — 0,001 % in leave-on products — 0,01 % in rinse-off products. (match via INCI)
-- **Linalyl Acetate** · CAS 115-95-7 · Annex III · 337 — List of substances which cosmetic products must not contain except subject to the restrictions laid down — The presence of the substance shall be indicated in the list of ingredients referred to in Article 19(1), point (g), when its concentration exceeds: — 0,001 % in leave-on products — 0,01 % in rinse-off products. (match via INCI)
-- **Vanillin** · CAS 121-33-5 · Annex III · 346 — List of substances which cosmetic products must not contain except subject to the restrictions laid down — The presence of the substance shall be indicated in the list of ingredients referred to in Article 19(1), point (g), when its concentration exceeds: — 0,001 % in leave-on products — 0,01 % in rinse-off products. (match via INCI)
 
 ### 🔴 Collistar Correc. Protect. Sun Face Fluid Dark Spots SPF50+ (SKU 7005231)
 Merk: Collistar

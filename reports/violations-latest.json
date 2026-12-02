@@ -1,13 +1,13 @@
 {
-  "lastScan": "2026-11-01T12:14:02.852Z",
+  "lastScan": "2026-12-02T00:38:47.135Z",
   "counts": {
-    "verboden": 1874,
-    "ok": 732,
-    "geen-inci": 3559,
-    "totaal": 6165
+    "verboden": 1876,
+    "ok": 730,
+    "geen-inci": 3673,
+    "totaal": 6279
   },
   "storeDomain": "leijtens.myshopify.com",
-  "shopifyTotalCount": 6165,
+  "shopifyTotalCount": 6279,
   "prohibitedList": {
     "count": 2346,
     "hash": "d7bb921e"
@@ -3734,7 +3734,7 @@
     {
       "id": "gid://shopify/Product/15246752645495",
       "sku": "PF023347",
-      "title": "ALPAPARF Lisse Design KT Maintenance Shampoo 250ml",
+      "title": "ALPAPARF Lisse Design KT Maintenance Shampoo",
       "brand": "Alfaparf",
       "image": "https://cdn.shopify.com/s/files/1/0946/5600/4471/files/MaintenanceShampoo250ml.jpg?v=1770216535",
       "status": "verboden",
@@ -36651,6 +36651,38 @@
       ]
     },
     {
+      "id": "gid://shopify/Product/15252715733367",
+      "sku": "15117",
+      "title": "Bjorn Axen Anti-Frizz Smooth Milk 150 ml",
+      "brand": "Bjorn Axen",
+      "image": "https://cdn.shopify.com/s/files/1/0946/5600/4471/files/BjornAxenAnti-FrizzSmoothMilk150ml.jpg?v=1764772546",
+      "status": "verboden",
+      "hits": [
+        {
+          "inci": "Linalyl Acetate",
+          "cas": "115-95-7",
+          "annex": "III",
+          "ref": "337",
+          "note": "The presence of the substance shall be indicated in the list of ingredients referred to in Article 19(1), point (g), when its concentration exceeds: — 0,001 % in leave-on products — 0,01 % in rinse-off products.",
+          "via": "INCI",
+          "soort": "beperkt",
+          "annexTitel": "List of substances which cosmetic products must not contain except subject to the restrictions laid down",
+          "ookIn": null
+        },
+        {
+          "inci": "Trimethylcyclopentenyl Methylisopentenol",
+          "cas": "67801-20-1",
+          "annex": "III",
+          "ref": "339",
+          "note": "The presence of the substance shall be indicated in the list of ingredients referred to in Article 19(1), point (g), when its concentration exceeds: — 0,001 % in leave-on products — 0,01 % in rinse-off products.",
+          "via": "INCI",
+          "soort": "beperkt",
+          "annexTitel": "List of substances which cosmetic products must not contain except subject to the restrictions laid down",
+          "ookIn": null
+        }
+      ]
+    },
+    {
       "id": "gid://shopify/Product/15252716552567",
       "sku": "",
       "title": "Bjorn Axen Cool Blonde Coloring Silver Shampoo 250 ml",
@@ -38732,6 +38764,28 @@
           "soort": "beperkt",
           "annexTitel": "List of substances which cosmetic products must not contain except subject to the restrictions laid down",
           "ookIn": null
+        },
+        {
+          "inci": "Limonene",
+          "cas": "138-86-3/ 7705-14-8; 5989-27-5; 5989-54-8",
+          "annex": "III",
+          "ref": "88",
+          "note": "The presence of the substance shall be indicated in the list of ingredients referred to in Article 19(1), point (g), when its concentration exceeds: — 0,001 % in leave-on products — 0,01 % in rinse-off products. The peroxide value for each substance shall be less than 20 mmoles/L (This limit applies",
+          "via": "INCI",
+          "soort": "beperkt",
+          "annexTitel": "List of substances which cosmetic products must not contain except subject to the restrictions laid down",
+          "ookIn": null
+        },
+        {
+          "inci": "Beta- Caryophyllene",
+          "cas": "87-44-5",
+          "annex": "III",
+          "ref": "332",
+          "note": "The presence of the substance shall be indicated in the list of ingredients referred to in Article 19(1), point (g), when its concentration exceeds: — 0,001 % in leave-on products — 0,01 % in rinse-off products.",
+          "via": "INCI",
+          "soort": "beperkt",
+          "annexTitel": "List of substances which cosmetic products must not contain except subject to the restrictions laid down",
+          "ookIn": null
         }
       ]
     },
@@ -40373,6 +40427,27 @@
           "annex": "III",
           "ref": "190",
           "note": "0.5% · Hair dye substance in non-oxidative hair dye products",
+          "via": "INCI",
+          "soort": "beperkt",
+          "annexTitel": "List of substances which cosmetic products must not contain except subject to the restrictions laid down",
+          "ookIn": null
+        }
+      ]
+    },
+    {
+      "id": "gid://shopify/Product/15252737589623",
+      "sku": "15086",
+      "title": "Bjorn Axen Moisture Hair Mask 200 ml",
+      "brand": "Bjorn Axen",
+      "image": "https://cdn.shopify.com/s/files/1/0946/5600/4471/files/Bjorn_Axen_Moisture_Hair_Mask_200_ml.jpg?v=1764836973",
+      "status": "verboden",
+      "hits": [
+        {
+          "inci": "Tetramethyl acetyloctahydronaphthalenes",
+          "cas": "54464-57-2/ 54464-59-4/ 68155-66-8/ 68155-67-9/",
+          "annex": "III",
+          "ref": "344",
+          "note": "The presence of the substance shall be indicated in the list of ingredients referred to in Article 19(1), point (g), when its concentration exceeds: — 0,001 % in leave-on products — 0,01 % in rinse-off products.",
           "via": "INCI",
           "soort": "beperkt",
           "annexTitel": "List of substances which cosmetic products must not contain except subject to the restrictions laid down",
@@ -72782,6 +72857,94 @@
           "soort": "beperkt",
           "annexTitel": "List of substances which cosmetic products must not contain except subject to the restrictions laid down",
           "ookIn": null
+        },
+        {
+          "inci": "Tetramethyl acetyloctahydronaphthalenes",
+          "cas": "54464-57-2/ 54464-59-4/ 68155-66-8/ 68155-67-9/",
+          "annex": "III",
+          "ref": "344",
+          "note": "The presence of the substance shall be indicated in the list of ingredients referred to in Article 19(1), point (g), when its concentration exceeds: — 0,001 % in leave-on products — 0,01 % in rinse-off products.",
+          "via": "INCI",
+          "soort": "beperkt",
+          "annexTitel": "List of substances which cosmetic products must not contain except subject to the restrictions laid down",
+          "ookIn": null
+        },
+        {
+          "inci": "Linalyl Acetate",
+          "cas": "115-95-7",
+          "annex": "III",
+          "ref": "337",
+          "note": "The presence of the substance shall be indicated in the list of ingredients referred to in Article 19(1), point (g), when its concentration exceeds: — 0,001 % in leave-on products — 0,01 % in rinse-off products.",
+          "via": "INCI",
+          "soort": "beperkt",
+          "annexTitel": "List of substances which cosmetic products must not contain except subject to the restrictions laid down",
+          "ookIn": null
+        },
+        {
+          "inci": "Limonene",
+          "cas": "138-86-3/ 7705-14-8; 5989-27-5; 5989-54-8",
+          "annex": "III",
+          "ref": "88",
+          "note": "The presence of the substance shall be indicated in the list of ingredients referred to in Article 19(1), point (g), when its concentration exceeds: — 0,001 % in leave-on products — 0,01 % in rinse-off products. The peroxide value for each substance shall be less than 20 mmoles/L (This limit applies",
+          "via": "INCI",
+          "soort": "beperkt",
+          "annexTitel": "List of substances which cosmetic products must not contain except subject to the restrictions laid down",
+          "ookIn": null
+        },
+        {
+          "inci": "ALPHA-ISOMETHYL IONONE",
+          "cas": "127-51-5",
+          "annex": "III",
+          "ref": "90",
+          "note": "The presence of the substance must be indicated in the list of ingredients referred to in Article 19(1)g when its concentration exceeds: \n- 0.001% in leave-on products\n- 0.01% in rinse-off products",
+          "via": "INCI",
+          "soort": "beperkt",
+          "annexTitel": "List of substances which cosmetic products must not contain except subject to the restrictions laid down",
+          "ookIn": null
+        },
+        {
+          "inci": "Linalool",
+          "cas": "78-70-6",
+          "annex": "III",
+          "ref": "84",
+          "note": "The presence of the substance must be indicated in the list of ingredients referred to in Article 19(1)g when its concentration exceeds: \n- 0.001% in leave-on products\n- 0.01% in rinse-off products",
+          "via": "INCI",
+          "soort": "beperkt",
+          "annexTitel": "List of substances which cosmetic products must not contain except subject to the restrictions laid down",
+          "ookIn": null
+        },
+        {
+          "inci": "HEXYL CINNAMAL",
+          "cas": "101-86-0",
+          "annex": "III",
+          "ref": "87",
+          "note": "The presence of the substance must be indicated in the list of ingredients referred to in Article 19(1)g when its concentration exceeds: \n- 0.001% in leave-on products\n- 0.01% in rinse-off products",
+          "via": "INCI",
+          "soort": "beperkt",
+          "annexTitel": "List of substances which cosmetic products must not contain except subject to the restrictions laid down",
+          "ookIn": null
+        },
+        {
+          "inci": "IMPERATORIN (9-(3-METHYLBUT-2-ENYLOXY)FURO[3,2-G]CHROMEN-7-ONE)",
+          "cas": "298-81-7 / 484-20-8 / 3902-71-4",
+          "annex": "II",
+          "ref": "358",
+          "note": "Alleen onder voorwaarde: Furocoumarines (e.g. trioxysalen (INN), 8-methoxypsoralen, 5-methoxypsoralen) except for normal content in natural essences used. In sun protection and in bronzing products, furocoumarines shall be below 1 mg/kg",
+          "via": "INCI",
+          "soort": "beperkt",
+          "annexTitel": "List of substances prohibited in cosmetic products",
+          "ookIn": null
+        },
+        {
+          "inci": "Eucalyptus Globulus Leaf Oil",
+          "cas": "97926-40-4/ 8000-48-4; 8000-48-4",
+          "annex": "III",
+          "ref": "355",
+          "note": "The presence of the substance or substances shall be indicated as ‘Eucalyptus Globulus Oil’ in the list of ingredients referred to in Article 19(1), point (g), when the concentration of the substance or substances exceeds: — 0,001 % in leave-on products — 0,01 % in rinse-off products.",
+          "via": "INCI",
+          "soort": "beperkt",
+          "annexTitel": "List of substances which cosmetic products must not contain except subject to the restrictions laid down",
+          "ookIn": null
         }
       ]
     },
@@ -73010,6 +73173,27 @@
       "title": "Bjorn Axen Moisture Conditioner",
       "brand": "Bjorn Axen",
       "image": "https://cdn.shopify.com/s/files/1/0946/5600/4471/files/Bjorn_Axen_Moisture_Conditioner_250_ml_a7429c8b-ebe1-43b7-a75f-fae6ebf05ee9.jpg?v=1767021652",
+      "status": "verboden",
+      "hits": [
+        {
+          "inci": "Tetramethyl acetyloctahydronaphthalenes",
+          "cas": "54464-57-2/ 54464-59-4/ 68155-66-8/ 68155-67-9/",
+          "annex": "III",
+          "ref": "344",
+          "note": "The presence of the substance shall be indicated in the list of ingredients referred to in Article 19(1), point (g), when its concentration exceeds: — 0,001 % in leave-on products — 0,01 % in rinse-off products.",
+          "via": "INCI",
+          "soort": "beperkt",
+          "annexTitel": "List of substances which cosmetic products must not contain except subject to the restrictions laid down",
+          "ookIn": null
+        }
+      ]
+    },
+    {
+      "id": "gid://shopify/Product/15281728618871",
+      "sku": "15090",
+      "title": "Bjorn Axen Moisture Shampoo",
+      "brand": "Bjorn Axen",
+      "image": "https://cdn.shopify.com/s/files/1/0946/5600/4471/files/Bjorn_Axen_Moisture_Shampoo_250_ml_2a82fd2a-3309-484b-ae73-b06490329793.jpg?v=1767021601",
       "status": "verboden",
       "hits": [
         {
@@ -75668,7 +75852,7 @@
     {
       "id": "gid://shopify/Product/15281735958903",
       "sku": "1056791",
-      "title": "DR IE Waterproof Tinted Moisturizer BB 30 ml SPF50 10",
+      "title": "DR IE Waterproof Tinted Moisturizer BB 30 ml SPF50",
       "brand": "Dr Irena Eris",
       "image": "https://cdn.shopify.com/s/files/1/0946/5600/4471/files/DR_IE_Waterproof_Tinted_Moisturizer_BB_30_ml_SPF50_10.jpg?v=1768993570",
       "status": "verboden",
@@ -88303,82 +88487,6 @@
       ]
     },
     {
-      "id": "gid://shopify/Product/15509518811511",
-      "sku": "7005234",
-      "title": "Collistar Protective Oil Coloured Hair 100 ml",
-      "brand": "Collistar",
-      "image": null,
-      "status": "verboden",
-      "hits": [
-        {
-          "inci": "BENZYL ALCOHOL",
-          "cas": "100-51-6",
-          "annex": "III",
-          "ref": "45",
-          "note": "(a) Solvent\n(b) Fragrance/ aromatic compositions/ their raw materials · For purposes other than inhibiting the development of microorganisms in the product. This purpose has to be apparent from the presentation of the product. The presence of the substance shall be indicated in the list of ingredien",
-          "via": "INCI",
-          "soort": "beperkt",
-          "annexTitel": "List of substances which cosmetic products must not contain except subject to the restrictions laid down",
-          "ookIn": null
-        },
-        {
-          "inci": "Benzyl salicylate",
-          "cas": "118-58-1",
-          "annex": "III",
-          "ref": "75",
-          "note": "(a) 4 %\n(b) 0,5 %\n(c) 1,3 %\n(d) 0,5 %\n(e) 0,5 %\n(f) 0,7 %\n(g) 0,2 %\n(h) 0,004 % \n(i) 0,91 % · (a) Fragrance products (hydroalcoholic and non-hydroalcoholic, spray and non-spray)\n(b) Rinse-off skin and hair products (except shower gel/bath products)\n(c) Shower gel/bath products\n(d) Leave-on skin and ",
-          "via": "INCI",
-          "soort": "beperkt",
-          "annexTitel": "List of substances which cosmetic products must not contain except subject to the restrictions laid down",
-          "ookIn": null
-        },
-        {
-          "inci": "Linalool",
-          "cas": "78-70-6",
-          "annex": "III",
-          "ref": "84",
-          "note": "The presence of the substance must be indicated in the list of ingredients referred to in Article 19(1)g when its concentration exceeds: \n- 0.001% in leave-on products\n- 0.01% in rinse-off products",
-          "via": "INCI",
-          "soort": "beperkt",
-          "annexTitel": "List of substances which cosmetic products must not contain except subject to the restrictions laid down",
-          "ookIn": null
-        },
-        {
-          "inci": "Dimethyl Phenethyl Acetate",
-          "cas": "151-05-3",
-          "annex": "III",
-          "ref": "334",
-          "note": "The presence of the substance shall be indicated in the list of ingredients referred to in Article 19(1), point (g), when its concentration exceeds: — 0,001 % in leave-on products — 0,01 % in rinse-off products.",
-          "via": "INCI",
-          "soort": "beperkt",
-          "annexTitel": "List of substances which cosmetic products must not contain except subject to the restrictions laid down",
-          "ookIn": null
-        },
-        {
-          "inci": "Linalyl Acetate",
-          "cas": "115-95-7",
-          "annex": "III",
-          "ref": "337",
-          "note": "The presence of the substance shall be indicated in the list of ingredients referred to in Article 19(1), point (g), when its concentration exceeds: — 0,001 % in leave-on products — 0,01 % in rinse-off products.",
-          "via": "INCI",
-          "soort": "beperkt",
-          "annexTitel": "List of substances which cosmetic products must not contain except subject to the restrictions laid down",
-          "ookIn": null
-        },
-        {
-          "inci": "Vanillin",
-          "cas": "121-33-5",
-          "annex": "III",
-          "ref": "346",
-          "note": "The presence of the substance shall be indicated in the list of ingredients referred to in Article 19(1), point (g), when its concentration exceeds: — 0,001 % in leave-on products — 0,01 % in rinse-off products.",
-          "via": "INCI",
-          "soort": "beperkt",
-          "annexTitel": "List of substances which cosmetic products must not contain except subject to the restrictions laid down",
-          "ookIn": null
-        }
-      ]
-    },
-    {
       "id": "gid://shopify/Product/15509520220535",
       "sku": "7005231",
       "title": "Collistar Correc. Protect. Sun Face Fluid Dark Spots SPF50+",
@@ -96612,7 +96720,7 @@
     {
       "id": "gid://shopify/Product/15246752645495",
       "sku": "PF023347",
-      "title": "ALPAPARF Lisse Design KT Maintenance Shampoo 250ml",
+      "title": "ALPAPARF Lisse Design KT Maintenance Shampoo",
       "brand": "Alfaparf",
       "image": "https://cdn.shopify.com/s/files/1/0946/5600/4471/files/MaintenanceShampoo250ml.jpg?v=1770216535",
       "status": "verboden",
@@ -132621,8 +132729,31 @@
       "title": "Bjorn Axen Anti-Frizz Smooth Milk 150 ml",
       "brand": "Bjorn Axen",
       "image": "https://cdn.shopify.com/s/files/1/0946/5600/4471/files/BjornAxenAnti-FrizzSmoothMilk150ml.jpg?v=1764772546",
-      "status": "ok",
-      "hits": []
+      "status": "verboden",
+      "hits": [
+        {
+          "inci": "Linalyl Acetate",
+          "cas": "115-95-7",
+          "annex": "III",
+          "ref": "337",
+          "note": "The presence of the substance shall be indicated in the list of ingredients referred to in Article 19(1), point (g), when its concentration exceeds: — 0,001 % in leave-on products — 0,01 % in rinse-off products.",
+          "via": "INCI",
+          "soort": "beperkt",
+          "annexTitel": "List of substances which cosmetic products must not contain except subject to the restrictions laid down",
+          "ookIn": null
+        },
+        {
+          "inci": "Trimethylcyclopentenyl Methylisopentenol",
+          "cas": "67801-20-1",
+          "annex": "III",
+          "ref": "339",
+          "note": "The presence of the substance shall be indicated in the list of ingredients referred to in Article 19(1), point (g), when its concentration exceeds: — 0,001 % in leave-on products — 0,01 % in rinse-off products.",
+          "via": "INCI",
+          "soort": "beperkt",
+          "annexTitel": "List of substances which cosmetic products must not contain except subject to the restrictions laid down",
+          "ookIn": null
+        }
+      ]
     },
     {
       "id": "gid://shopify/Product/15252715798903",
@@ -135147,6 +135278,28 @@
           "soort": "beperkt",
           "annexTitel": "List of substances which cosmetic products must not contain except subject to the restrictions laid down",
           "ookIn": null
+        },
+        {
+          "inci": "Limonene",
+          "cas": "138-86-3/ 7705-14-8; 5989-27-5; 5989-54-8",
+          "annex": "III",
+          "ref": "88",
+          "note": "The presence of the substance shall be indicated in the list of ingredients referred to in Article 19(1), point (g), when its concentration exceeds: — 0,001 % in leave-on products — 0,01 % in rinse-off products. The peroxide value for each substance shall be less than 20 mmoles/L (This limit applies",
+          "via": "INCI",
+          "soort": "beperkt",
+          "annexTitel": "List of substances which cosmetic products must not contain except subject to the restrictions laid down",
+          "ookIn": null
+        },
+        {
+          "inci": "Beta- Caryophyllene",
+          "cas": "87-44-5",
+          "annex": "III",
+          "ref": "332",
+          "note": "The presence of the substance shall be indicated in the list of ingredients referred to in Article 19(1), point (g), when its concentration exceeds: — 0,001 % in leave-on products — 0,01 % in rinse-off products.",
+          "via": "INCI",
+          "soort": "beperkt",
+          "annexTitel": "List of substances which cosmetic products must not contain except subject to the restrictions laid down",
+          "ookIn": null
         }
       ]
     },
@@ -137125,8 +137278,20 @@
       "title": "Bjorn Axen Moisture Hair Mask 200 ml",
       "brand": "Bjorn Axen",
       "image": "https://cdn.shopify.com/s/files/1/0946/5600/4471/files/Bjorn_Axen_Moisture_Hair_Mask_200_ml.jpg?v=1764836973",
-      "status": "ok",
-      "hits": []
+      "status": "verboden",
+      "hits": [
+        {
+          "inci": "Tetramethyl acetyloctahydronaphthalenes",
+          "cas": "54464-57-2/ 54464-59-4/ 68155-66-8/ 68155-67-9/",
+          "annex": "III",
+          "ref": "344",
+          "note": "The presence of the substance shall be indicated in the list of ingredients referred to in Article 19(1), point (g), when its concentration exceeds: — 0,001 % in leave-on products — 0,01 % in rinse-off products.",
+          "via": "INCI",
+          "soort": "beperkt",
+          "annexTitel": "List of substances which cosmetic products must not contain except subject to the restrictions laid down",
+          "ookIn": null
+        }
+      ]
     },
     {
       "id": "gid://shopify/Product/15252738769271",
@@ -160136,7 +160301,7 @@
       "sku": "469-4008",
       "title": "NEUMA Pomp 946ml",
       "brand": "Neuma",
-      "image": null,
+      "image": "https://cdn.shopify.com/s/files/1/0946/5600/4471/files/NEUMAPomp946ml.png?v=1793633570",
       "status": "geen-inci",
       "hits": []
     },
@@ -162303,7 +162468,7 @@
     },
     {
       "id": "gid://shopify/Product/15259162607991",
-      "sku": "ID2031",
+      "sku": "ID2032",
       "title": "Olivia Garden Expert Care Oval Boar&Nylon Bristles Silver",
       "brand": "Olivia Garden",
       "image": "https://cdn.shopify.com/s/files/1/0946/5600/4471/files/ExpertCareOvalBoar_NylonBristlesSilver.jpg?v=1770303929",
@@ -183604,7 +183769,7 @@
     {
       "id": "gid://shopify/Product/15261869932919",
       "sku": "43217047",
-      "title": "LABEL.M Fashion Editon Text. Vol. Spray 200ml new",
+      "title": "LABEL.M Fashion Edition Text. Vol. Spray 200ml",
       "brand": "Label.M",
       "image": "https://cdn.shopify.com/s/files/1/0946/5600/4471/files/FashionEditionTexturisingVolumeSpray.jpg?v=1770210190",
       "status": "geen-inci",
@@ -187683,6 +187848,94 @@
           "soort": "beperkt",
           "annexTitel": "List of substances which cosmetic products must not contain except subject to the restrictions laid down",
           "ookIn": null
+        },
+        {
+          "inci": "Tetramethyl acetyloctahydronaphthalenes",
+          "cas": "54464-57-2/ 54464-59-4/ 68155-66-8/ 68155-67-9/",
+          "annex": "III",
+          "ref": "344",
+          "note": "The presence of the substance shall be indicated in the list of ingredients referred to in Article 19(1), point (g), when its concentration exceeds: — 0,001 % in leave-on products — 0,01 % in rinse-off products.",
+          "via": "INCI",
+          "soort": "beperkt",
+          "annexTitel": "List of substances which cosmetic products must not contain except subject to the restrictions laid down",
+          "ookIn": null
+        },
+        {
+          "inci": "Linalyl Acetate",
+          "cas": "115-95-7",
+          "annex": "III",
+          "ref": "337",
+          "note": "The presence of the substance shall be indicated in the list of ingredients referred to in Article 19(1), point (g), when its concentration exceeds: — 0,001 % in leave-on products — 0,01 % in rinse-off products.",
+          "via": "INCI",
+          "soort": "beperkt",
+          "annexTitel": "List of substances which cosmetic products must not contain except subject to the restrictions laid down",
+          "ookIn": null
+        },
+        {
+          "inci": "Limonene",
+          "cas": "138-86-3/ 7705-14-8; 5989-27-5; 5989-54-8",
+          "annex": "III",
+          "ref": "88",
+          "note": "The presence of the substance shall be indicated in the list of ingredients referred to in Article 19(1), point (g), when its concentration exceeds: — 0,001 % in leave-on products — 0,01 % in rinse-off products. The peroxide value for each substance shall be less than 20 mmoles/L (This limit applies",
+          "via": "INCI",
+          "soort": "beperkt",
+          "annexTitel": "List of substances which cosmetic products must not contain except subject to the restrictions laid down",
+          "ookIn": null
+        },
+        {
+          "inci": "ALPHA-ISOMETHYL IONONE",
+          "cas": "127-51-5",
+          "annex": "III",
+          "ref": "90",
+          "note": "The presence of the substance must be indicated in the list of ingredients referred to in Article 19(1)g when its concentration exceeds: \n- 0.001% in leave-on products\n- 0.01% in rinse-off products",
+          "via": "INCI",
+          "soort": "beperkt",
+          "annexTitel": "List of substances which cosmetic products must not contain except subject to the restrictions laid down",
+          "ookIn": null
+        },
+        {
+          "inci": "Linalool",
+          "cas": "78-70-6",
+          "annex": "III",
+          "ref": "84",
+          "note": "The presence of the substance must be indicated in the list of ingredients referred to in Article 19(1)g when its concentration exceeds: \n- 0.001% in leave-on products\n- 0.01% in rinse-off products",
+          "via": "INCI",
+          "soort": "beperkt",
+          "annexTitel": "List of substances which cosmetic products must not contain except subject to the restrictions laid down",
+          "ookIn": null
+        },
+        {
+          "inci": "HEXYL CINNAMAL",
+          "cas": "101-86-0",
+          "annex": "III",
+          "ref": "87",
+          "note": "The presence of the substance must be indicated in the list of ingredients referred to in Article 19(1)g when its concentration exceeds: \n- 0.001% in leave-on products\n- 0.01% in rinse-off products",
+          "via": "INCI",
+          "soort": "beperkt",
+          "annexTitel": "List of substances which cosmetic products must not contain except subject to the restrictions laid down",
+          "ookIn": null
+        },
+        {
+          "inci": "IMPERATORIN (9-(3-METHYLBUT-2-ENYLOXY)FURO[3,2-G]CHROMEN-7-ONE)",
+          "cas": "298-81-7 / 484-20-8 / 3902-71-4",
+          "annex": "II",
+          "ref": "358",
+          "note": "Alleen onder voorwaarde: Furocoumarines (e.g. trioxysalen (INN), 8-methoxypsoralen, 5-methoxypsoralen) except for normal content in natural essences used. In sun protection and in bronzing products, furocoumarines shall be below 1 mg/kg",
+          "via": "INCI",
+          "soort": "beperkt",
+          "annexTitel": "List of substances prohibited in cosmetic products",
+          "ookIn": null
+        },
+        {
+          "inci": "Eucalyptus Globulus Leaf Oil",
+          "cas": "97926-40-4/ 8000-48-4; 8000-48-4",
+          "annex": "III",
+          "ref": "355",
+          "note": "The presence of the substance or substances shall be indicated as ‘Eucalyptus Globulus Oil’ in the list of ingredients referred to in Article 19(1), point (g), when the concentration of the substance or substances exceeds: — 0,001 % in leave-on products — 0,01 % in rinse-off products.",
+          "via": "INCI",
+          "soort": "beperkt",
+          "annexTitel": "List of substances which cosmetic products must not contain except subject to the restrictions laid down",
+          "ookIn": null
         }
       ]
     },
@@ -187959,8 +188212,20 @@
       "title": "Bjorn Axen Moisture Shampoo",
       "brand": "Bjorn Axen",
       "image": "https://cdn.shopify.com/s/files/1/0946/5600/4471/files/Bjorn_Axen_Moisture_Shampoo_250_ml_2a82fd2a-3309-484b-ae73-b06490329793.jpg?v=1767021601",
-      "status": "ok",
-      "hits": []
+      "status": "verboden",
+      "hits": [
+        {
+          "inci": "Tetramethyl acetyloctahydronaphthalenes",
+          "cas": "54464-57-2/ 54464-59-4/ 68155-66-8/ 68155-67-9/",
+          "annex": "III",
+          "ref": "344",
+          "note": "The presence of the substance shall be indicated in the list of ingredients referred to in Article 19(1), point (g), when its concentration exceeds: — 0,001 % in leave-on products — 0,01 % in rinse-off products.",
+          "via": "INCI",
+          "soort": "beperkt",
+          "annexTitel": "List of substances which cosmetic products must not contain except subject to the restrictions laid down",
+          "ookIn": null
+        }
+      ]
     },
     {
       "id": "gid://shopify/Product/15281728651639",
@@ -191424,7 +191689,7 @@
     {
       "id": "gid://shopify/Product/15281735958903",
       "sku": "1056791",
-      "title": "DR IE Waterproof Tinted Moisturizer BB 30 ml SPF50 10",
+      "title": "DR IE Waterproof Tinted Moisturizer BB 30 ml SPF50",
       "brand": "Dr Irena Eris",
       "image": "https://cdn.shopify.com/s/files/1/0946/5600/4471/files/DR_IE_Waterproof_Tinted_Moisturizer_BB_30_ml_SPF50_10.jpg?v=1768993570",
       "status": "verboden",
@@ -209198,82 +209463,6 @@
       "hits": []
     },
     {
-      "id": "gid://shopify/Product/15509518811511",
-      "sku": "7005234",
-      "title": "Collistar Protective Oil Coloured Hair 100 ml",
-      "brand": "Collistar",
-      "image": null,
-      "status": "verboden",
-      "hits": [
-        {
-          "inci": "BENZYL ALCOHOL",
-          "cas": "100-51-6",
-          "annex": "III",
-          "ref": "45",
-          "note": "(a) Solvent\n(b) Fragrance/ aromatic compositions/ their raw materials · For purposes other than inhibiting the development of microorganisms in the product. This purpose has to be apparent from the presentation of the product. The presence of the substance shall be indicated in the list of ingredien",
-          "via": "INCI",
-          "soort": "beperkt",
-          "annexTitel": "List of substances which cosmetic products must not contain except subject to the restrictions laid down",
-          "ookIn": null
-        },
-        {
-          "inci": "Benzyl salicylate",
-          "cas": "118-58-1",
-          "annex": "III",
-          "ref": "75",
-          "note": "(a) 4 %\n(b) 0,5 %\n(c) 1,3 %\n(d) 0,5 %\n(e) 0,5 %\n(f) 0,7 %\n(g) 0,2 %\n(h) 0,004 % \n(i) 0,91 % · (a) Fragrance products (hydroalcoholic and non-hydroalcoholic, spray and non-spray)\n(b) Rinse-off skin and hair products (except shower gel/bath products)\n(c) Shower gel/bath products\n(d) Leave-on skin and ",
-          "via": "INCI",
-          "soort": "beperkt",
-          "annexTitel": "List of substances which cosmetic products must not contain except subject to the restrictions laid down",
-          "ookIn": null
-        },
-        {
-          "inci": "Linalool",
-          "cas": "78-70-6",
-          "annex": "III",
-          "ref": "84",
-          "note": "The presence of the substance must be indicated in the list of ingredients referred to in Article 19(1)g when its concentration exceeds: \n- 0.001% in leave-on products\n- 0.01% in rinse-off products",
-          "via": "INCI",
-          "soort": "beperkt",
-          "annexTitel": "List of substances which cosmetic products must not contain except subject to the restrictions laid down",
-          "ookIn": null
-        },
-        {
-          "inci": "Dimethyl Phenethyl Acetate",
-          "cas": "151-05-3",
-          "annex": "III",
-          "ref": "334",
-          "note": "The presence of the substance shall be indicated in the list of ingredients referred to in Article 19(1), point (g), when its concentration exceeds: — 0,001 % in leave-on products — 0,01 % in rinse-off products.",
-          "via": "INCI",
-          "soort": "beperkt",
-          "annexTitel": "List of substances which cosmetic products must not contain except subject to the restrictions laid down",
-          "ookIn": null
-        },
-        {
-          "inci": "Linalyl Acetate",
-          "cas": "115-95-7",
-          "annex": "III",
-          "ref": "337",
-          "note": "The presence of the substance shall be indicated in the list of ingredients referred to in Article 19(1), point (g), when its concentration exceeds: — 0,001 % in leave-on products — 0,01 % in rinse-off products.",
-          "via": "INCI",
-          "soort": "beperkt",
-          "annexTitel": "List of substances which cosmetic products must not contain except subject to the restrictions laid down",
-          "ookIn": null
-        },
-        {
-          "inci": "Vanillin",
-          "cas": "121-33-5",
-          "annex": "III",
-          "ref": "346",
-          "note": "The presence of the substance shall be indicated in the list of ingredients referred to in Article 19(1), point (g), when its concentration exceeds: — 0,001 % in leave-on products — 0,01 % in rinse-off products.",
-          "via": "INCI",
-          "soort": "beperkt",
-          "annexTitel": "List of substances which cosmetic products must not contain except subject to the restrictions laid down",
-          "ookIn": null
-        }
-      ]
-    },
-    {
       "id": "gid://shopify/Product/15509518844279",
       "sku": "7005230",
       "title": "Collistar Correc. Protect. Sun Stick Dark Spots SPF 50+",
@@ -217391,10 +217580,10 @@
     {
       "id": "gid://shopify/Product/15541714649463",
       "sku": "PF031146",
-      "title": "ALFAPARF Pigments Colour Lab 250ml",
+      "title": "ALFAPARF Pigments Color Lab 250ml",
       "brand": "Alfaparf",
-      "image": null,
-      "status": "geen-inci",
+      "image": "https://cdn.shopify.com/s/files/1/0946/5600/4471/files/ALFAPARFPigmentsColorLab250ml.png?v=1793709746",
+      "status": "ok",
       "hits": []
     },
     {
@@ -218006,7 +218195,7 @@
     {
       "id": "gid://shopify/Product/15548072984951",
       "sku": "4502984",
-      "title": "Collistar SAMPLE (10 st) Rigenera Smoot. Anti-Wrinkle Nourish. Cream",
+      "title": "Collistar SAMPLE  Rigenera Smoot. Anti-Wrinkle Nourish. Cream",
       "brand": "Collistar",
       "image": "https://cdn.shopify.com/s/files/1/0946/5600/4471/files/SAMPLE.png?v=1777986140",
       "status": "geen-inci",
@@ -218051,7 +218240,7 @@
     {
       "id": "gid://shopify/Product/15548073181559",
       "sku": "4503020",
-      "title": "Collistar SAMPLE (10 st) Lift HD+ Lifting Firming Cream",
+      "title": "Collistar SAMPLE  Lift HD+ Lifting Firming Cream",
       "brand": "Collistar",
       "image": "https://cdn.shopify.com/s/files/1/0946/5600/4471/files/SAMPLE.jpg?v=1777985877",
       "status": "geen-inci",
@@ -218087,7 +218276,7 @@
     {
       "id": "gid://shopify/Product/15548073410935",
       "sku": "4503021",
-      "title": "Collistar SAMPLE (10 st) Futura Revitalizing Brightening Cream",
+      "title": "Collistar SAMPLE  Futura Revitalizing Brightening Cream",
       "brand": "Collistar",
       "image": "https://cdn.shopify.com/s/files/1/0946/5600/4471/files/SAMPLE.png?v=1777986140",
       "status": "geen-inci",
@@ -218132,7 +218321,7 @@
     {
       "id": "gid://shopify/Product/15548073673079",
       "sku": "4502301",
-      "title": "Collistar SAMPLE (10 st) Unica Even Finish Redensifying Cream",
+      "title": "Collistar SAMPLE  Unica Even Finish Redensifying Cream",
       "brand": "Collistar",
       "image": "https://cdn.shopify.com/s/files/1/0946/5600/4471/files/SAMPLE.png?v=1777986140",
       "status": "geen-inci",
@@ -218177,7 +218366,7 @@
     {
       "id": "gid://shopify/Product/15548073836919",
       "sku": "4503001",
-      "title": "Collistar SAMPLE (10 st) Anticellulite Even Finish Cryo-Gel",
+      "title": "Collistar SAMPLE Anticellulite Even Finish Cryo-Gel",
       "brand": "Collistar",
       "image": "https://cdn.shopify.com/s/files/1/0946/5600/4471/files/SAMPLE.jpg?v=1777985877",
       "status": "geen-inci",
@@ -218186,7 +218375,7 @@
     {
       "id": "gid://shopify/Product/15548073869687",
       "sku": "4503002",
-      "title": "Collistar SAMPLE (10 st) Anti-Water Thermal Talasso-Scrub",
+      "title": "Collistar SAMPLE Anti-Water Thermal Talasso-Scrub",
       "brand": "Collistar",
       "image": "https://cdn.shopify.com/s/files/1/0946/5600/4471/files/SAMPLE.jpg?v=1777985877",
       "status": "geen-inci",
@@ -218204,7 +218393,7 @@
     {
       "id": "gid://shopify/Product/15548074000759",
       "sku": "4503004",
-      "title": "Collistar SAMPLE (10 st) Elasticizing Firming Talasso-Scrub",
+      "title": "Collistar SAMPLE  Elasticizing Firming Talasso-Scrub",
       "brand": "Collistar",
       "image": "https://cdn.shopify.com/s/files/1/0946/5600/4471/files/SAMPLE.jpg?v=1777985877",
       "status": "geen-inci",
@@ -218222,7 +218411,7 @@
     {
       "id": "gid://shopify/Product/15548074164599",
       "sku": "4503013",
-      "title": "Collistar SAMPLE (10 st) Elasticizing Intensive Firming Superserum",
+      "title": "Collistar SAMPLE  Elasticizing Intensive Firming Superserum",
       "brand": "Collistar",
       "image": "https://cdn.shopify.com/s/files/1/0946/5600/4471/files/SAMPLE.jpg?v=1777985877",
       "status": "geen-inci",
@@ -218240,7 +218429,7 @@
     {
       "id": "gid://shopify/Product/15548074262903",
       "sku": "4503000",
-      "title": "Collistar SAMPLE (10 st) Intensive Reshaping Firming Cream",
+      "title": "Collistar SAMPLE  Intensive Reshaping Firming Cream",
       "brand": "Collistar",
       "image": "https://cdn.shopify.com/s/files/1/0946/5600/4471/files/SAMPLE.jpg?v=1777985877",
       "status": "geen-inci",
@@ -218285,7 +218474,7 @@
     {
       "id": "gid://shopify/Product/15548074492279",
       "sku": "4503015",
-      "title": "Collistar SAMPLE (10 st) Hydra Smoothing Sublime Fluid",
+      "title": "Collistar SAMPLE  Hydra Smoothing Sublime Fluid",
       "brand": "Collistar",
       "image": "https://cdn.shopify.com/s/files/1/0946/5600/4471/files/SAMPLE.jpg?v=1777985877",
       "status": "geen-inci",
@@ -218303,7 +218492,7 @@
     {
       "id": "gid://shopify/Product/15548074656119",
       "sku": "4501607",
-      "title": "Collistar SAMPLE (10 st) Benessere Body Frag. Neroli & Helichrysum",
+      "title": "Collistar SAMPLE  Benessere Body Frag. Neroli & Helichrysum",
       "brand": "Collistar",
       "image": "https://cdn.shopify.com/s/files/1/0946/5600/4471/files/SAMPLE.jpg?v=1777985877",
       "status": "geen-inci",
@@ -218321,7 +218510,7 @@
     {
       "id": "gid://shopify/Product/15548074885495",
       "sku": "4501608",
-      "title": "Collistar SAMPLE (10 st) Benessere Body Fragrance Fig & Wisteria",
+      "title": "Collistar SAMPLE  Benessere Body Fragrance Fig & Wisteria",
       "brand": "Collistar",
       "image": "https://cdn.shopify.com/s/files/1/0946/5600/4471/files/SAMPLE.jpg?v=1777985877",
       "status": "geen-inci",
@@ -218339,7 +218528,7 @@
     {
       "id": "gid://shopify/Product/15548075147639",
       "sku": "4503032",
-      "title": "Collistar SAMPLE (10 st) Face Magic Drops",
+      "title": "Collistar SAMPLE  Face Magic Drops",
       "brand": "Collistar",
       "image": "https://cdn.shopify.com/s/files/1/0946/5600/4471/files/SAMPLE.png?v=1777986140",
       "status": "geen-inci",
@@ -218348,18 +218537,9 @@
     {
       "id": "gid://shopify/Product/15548075278711",
       "sku": "4501405",
-      "title": "Collistar SAMPLE (10 st) Body-Legs Magic Drops",
+      "title": "Collistar SAMPLE  Body-Legs Magic Drops",
       "brand": "Collistar",
       "image": "https://cdn.shopify.com/s/files/1/0946/5600/4471/files/SAMPLE.jpg?v=1777985877",
-      "status": "geen-inci",
-      "hits": []
-    },
-    {
-      "id": "gid://shopify/Product/15548075409783",
-      "sku": "4501406",
-      "title": "Collistar SAMPLE (10 st) Magic Drops Glow",
-      "brand": "Collistar",
-      "image": "https://cdn.shopify.com/s/files/1/0946/5600/4471/files/SAMPLE.png?v=1777986140",
       "status": "geen-inci",
       "hits": []
     },
@@ -221683,7 +221863,7 @@
     },
     {
       "id": "gid://shopify/Product/15556961599863",
-      "sku": "4503426",
+      "sku": "4503410",
       "title": "Collistar TESTER Liquid Eyeshadow Magnetico",
       "brand": "Collistar",
       "image": "https://cdn.shopify.com/s/files/1/0946/5600/4471/files/8015150014366r_1_4ee178b0-0c84-4d0b-a5f0-6f61f8935ac1.jpg?v=1790235788",
@@ -221909,7 +222089,7 @@
     {
       "id": "gid://shopify/Product/15561403892087",
       "sku": "4503425",
-      "title": "Collistar SAMPLE (10 st)Drops in Cream Collagen 2 ml",
+      "title": "Collistar SAMPLE Drops in Cream Collagen 2 ml",
       "brand": "Collistar",
       "image": "https://cdn.shopify.com/s/files/1/0946/5600/4471/files/SAMPLE.png?v=1777986140",
       "status": "geen-inci",
@@ -221918,7 +222098,7 @@
     {
       "id": "gid://shopify/Product/15561404875127",
       "sku": "4503404",
-      "title": "Collistar SAMPLE (10 st) Drops in Cream Hyaluronic Acid 2 ml",
+      "title": "Collistar SAMPLE  Drops in Cream Hyaluronic Acid 2 ml",
       "brand": "Collistar",
       "image": "https://cdn.shopify.com/s/files/1/0946/5600/4471/files/SAMPLE.jpg?v=1777985877",
       "status": "geen-inci",
@@ -221927,7 +222107,7 @@
     {
       "id": "gid://shopify/Product/15561410281847",
       "sku": "4503409",
-      "title": "Collistar SAMPLE (10 st) Drops in Cream Vitamin C 2 ml",
+      "title": "Collistar SAMPLE  Drops in Cream Vitamin C 2 ml",
       "brand": "Collistar",
       "image": "https://cdn.shopify.com/s/files/1/0946/5600/4471/files/SAMPLE.jpg?v=1777985877",
       "status": "geen-inci",
@@ -221936,7 +222116,7 @@
     {
       "id": "gid://shopify/Product/15561410347383",
       "sku": "4503418",
-      "title": "Collistar SAMPLE (10 st) Drops in Cream Multipeptides 2 ml",
+      "title": "Collistar SAMPLE  Drops in Cream Multipeptides 2 ml",
       "brand": "Collistar",
       "image": "https://cdn.shopify.com/s/files/1/0946/5600/4471/files/SAMPLE.jpg?v=1777985877",
       "status": "geen-inci",
@@ -221945,7 +222125,7 @@
     {
       "id": "gid://shopify/Product/15561410576759",
       "sku": "4503408",
-      "title": "Collistar SAMPLE (10 st) Drops in Cream Salicylic Acid 2 ml",
+      "title": "Collistar SAMPLE Drops in Cream Salicylic Acid 2 ml",
       "brand": "Collistar",
       "image": "https://cdn.shopify.com/s/files/1/0946/5600/4471/files/SAMPLE.png?v=1777986140",
       "status": "geen-inci",
@@ -221954,7 +222134,7 @@
     {
       "id": "gid://shopify/Product/15561410740599",
       "sku": "4503419",
-      "title": "Collistar SAMPLE (10 st) Eye Contour Hyaluronic Acid 1,5 ml",
+      "title": "Collistar SAMPLE Eye Contour Hyaluronic Acid 1,5 ml",
       "brand": "Collistar",
       "image": "https://cdn.shopify.com/s/files/1/0946/5600/4471/files/SAMPLE.jpg?v=1777985877",
       "status": "geen-inci",
@@ -221963,7 +222143,7 @@
     {
       "id": "gid://shopify/Product/15561411133815",
       "sku": "4503420",
-      "title": "Collistar SAMPLE (10 st) Eye Contour Vitamin C 1,5 ml",
+      "title": "Collistar SAMPLE Eye Contour Vitamin C 1,5 ml",
       "brand": "Collistar",
       "image": "https://cdn.shopify.com/s/files/1/0946/5600/4471/files/SAMPLE.jpg?v=1777985877",
       "status": "geen-inci",
@@ -222509,7 +222689,7 @@
       "id": "gid://shopify/Product/15574627058039",
       "sku": "PP032641",
       "title": "ALFAPARF APMP-SDL Shopper 2025 20pcs",
-      "brand": "BYLEIJTENS",
+      "brand": "Alfaparf",
       "image": null,
       "status": "geen-inci",
       "hits": []
@@ -222570,7 +222750,7 @@
     },
     {
       "id": "gid://shopify/Product/15574660710775",
-      "sku": "4502876",
+      "sku": "K90832",
       "title": "Collistar 1/2 TRAY Factise Bronzing Powder Magica",
       "brand": "Collistar",
       "image": null,
@@ -222671,8 +222851,8 @@
       "id": "gid://shopify/Product/15575469949303",
       "sku": "92091003",
       "title": "Mavala KIT Mini Color 003 Paris & 033 Las Vegas",
-      "brand": "BYLEIJTENS",
-      "image": null,
+      "brand": "Mavala",
+      "image": "https://cdn.shopify.com/s/files/1/0946/5600/4471/files/92091003000KIT2MINI-PARIS_LASVEGAS-verso.jpg?v=1793807935",
       "status": "geen-inci",
       "hits": []
     },
@@ -222680,8 +222860,8 @@
       "id": "gid://shopify/Product/15575471161719",
       "sku": "92091056",
       "title": "Mavala KIT Mini Color 056 Riga & 396 Velvet",
-      "brand": "BYLEIJTENS",
-      "image": null,
+      "brand": "Mavala",
+      "image": "https://cdn.shopify.com/s/files/1/0946/5600/4471/files/92091056000KIT2MINI-RIGA_VELVET-verso.jpg?v=1793807820",
       "status": "geen-inci",
       "hits": []
     },
@@ -222689,8 +222869,8 @@
       "id": "gid://shopify/Product/15575476896119",
       "sku": "92091500640",
       "title": "Mavala KIT Cuticle Care Routine",
-      "brand": "BYLEIJTENS",
-      "image": null,
+      "brand": "Mavala",
+      "image": "https://cdn.shopify.com/s/files/1/0946/5600/4471/files/92091500640CUTICLECAREROUTINE-recto.jpg?v=1793807647",
       "status": "geen-inci",
       "hits": []
     },
@@ -222734,24 +222914,6 @@
       "id": "gid://shopify/Product/15583787352439",
       "sku": "90090623001",
       "title": "Mavala High Shine Buffer",
-      "brand": "BYLEIJTENS",
-      "image": null,
-      "status": "geen-inci",
-      "hits": []
-    },
-    {
-      "id": "gid://shopify/Product/15585971994999",
-      "sku": "",
-      "title": "Debby Glossy Vibes Lipgloss 01",
-      "brand": "BYLEIJTENS",
-      "image": null,
-      "status": "geen-inci",
-      "hits": []
-    },
-    {
-      "id": "gid://shopify/Product/15585972027767",
-      "sku": "",
-      "title": "Debby Glossy Vibes Lipgloss 01",
       "brand": "BYLEIJTENS",
       "image": null,
       "status": "geen-inci",
@@ -222851,7 +223013,7 @@
       "id": "gid://shopify/Product/15585979957623",
       "sku": "506433",
       "title": "Debby TESTER Glossy Vibes Lipgloss 01",
-      "brand": "BYLEIJTENS",
+      "brand": "deBBY",
       "image": null,
       "status": "geen-inci",
       "hits": []
@@ -222941,7 +223103,7 @@
       "id": "gid://shopify/Product/15585990410615",
       "sku": "507010",
       "title": "Debby COUVETTE Glossy Vibes Lipgloss",
-      "brand": "BYLEIJTENS",
+      "brand": "deBBY",
       "image": null,
       "status": "geen-inci",
       "hits": []
@@ -222958,7 +223120,7 @@
     {
       "id": "gid://shopify/Product/15588069343607",
       "sku": "",
-      "title": "LABEL.M Mini Radiance Oil Keychain 6 st bundelkorting",
+      "title": "LABEL.M Mini Radiance Oil Keychain 6 st / 10% bundelkorting",
       "brand": "Label.M",
       "image": "https://cdn.shopify.com/s/files/1/0946/5600/4471/files/LABEL.MMiniRadianceOilKeychain.png?v=1793177666",
       "status": "geen-inci",
@@ -223086,6 +223248,1068 @@
       "sku": "7008393",
       "title": "Collistar Face Magic Drops 10 ml",
       "brand": "BYLEIJTENS",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15593598583159",
+      "sku": "506136",
+      "title": "Debby Glossy Vibes Lipgloss",
+      "brand": "deBBY",
+      "image": "https://cdn.shopify.com/s/files/1/0946/5600/4471/files/MYV011426_GLOSSY_VIBES_DEBBY_01.jpg?v=1793805233",
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15593632072055",
+      "sku": "506433",
+      "title": "Debby TESTER Glossy Vibes Lipgloss",
+      "brand": "deBBY",
+      "image": "https://cdn.shopify.com/s/files/1/0946/5600/4471/files/MYV011426_GLOSSY_VIBES_DEBBY_01_1e6e49d0-f47d-4320-bf87-45cac2500f4b.jpg?v=1793805327",
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15593975873911",
+      "sku": "PF029112",
+      "title": "ALFAPARF Lisse Design KT Maintenance Shampoo 1000ml",
+      "brand": "Alfaparf",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15603988496759",
+      "sku": "",
+      "title": "Bjorn Axen GWP Scalp Shampoo 25 ml",
+      "brand": "Bjorn Axen",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15603988824439",
+      "sku": "",
+      "title": "Bjorn Axen GWP Scalp Conditioner 25 ml",
+      "brand": "Bjorn Axen",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15603989152119",
+      "sku": "15124",
+      "title": "Bjorn Axen GWP NEW Repair Shampoo 25 ml",
+      "brand": "Bjorn Axen",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15603989348727",
+      "sku": "15125",
+      "title": "Bjorn Axen GWP NEW Repair conditioner 25 ml",
+      "brand": "Bjorn Axen",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15603989610871",
+      "sku": "15088",
+      "title": "Bjorn Axen GWP Moisture Shampoo 25 ml",
+      "brand": "Bjorn Axen",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15603989807479",
+      "sku": "15089",
+      "title": "Bjorn Axen GWP Moisture Conditioner 25 ml",
+      "brand": "Bjorn Axen",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15603990069623",
+      "sku": "29003",
+      "title": "Bjorn Axen GWP Hair Towel Wrap Green",
+      "brand": "Bjorn Axen",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15603990659447",
+      "sku": "15134",
+      "title": "Bjorn Axen GWP Curl Shampoo 25 ml",
+      "brand": "Bjorn Axen",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15603990987127",
+      "sku": "15135",
+      "title": "Bjorn Axen GWP Curl Conditioner 25 ml",
+      "brand": "Bjorn Axen",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15603991085431",
+      "sku": "15098",
+      "title": "Bjorn Axen GWP Color Seal Shampoo 25 ml",
+      "brand": "Bjorn Axen",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15603991806327",
+      "sku": "15099",
+      "title": "Bjorn Axen GWP Color Seal Conditioner 25 ml",
+      "brand": "Bjorn Axen",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15603992035703",
+      "sku": "BT17051",
+      "title": "Bjorn Axen GWP BT Travel Size Dry Shampoo Green Apple 80 ml",
+      "brand": "Bjorn Axen",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15603992232311",
+      "sku": "",
+      "title": "Bjorn Axen GWP Bon Voy Ink Dustbag",
+      "brand": "Bjorn Axen",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15603992265079",
+      "sku": "15118",
+      "title": "Bjorn Axen GWP Anti-Frizz Shampoo 20 ml",
+      "brand": "Bjorn Axen",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15603992330615",
+      "sku": "15119",
+      "title": "Bjorn Axen GWP Anti-Frizz Conditioner 20 ml",
+      "brand": "Bjorn Axen",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15608850415991",
+      "sku": "90051700",
+      "title": "Mavala Bronzer & Blush",
+      "brand": "BYLEIJTENS",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15609909281143",
+      "sku": "608988",
+      "title": "Tweezerman MAGNETIC COUNTER DISPLAY Small (retail & studio)",
+      "brand": "Tweezerman",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15609949520247",
+      "sku": "",
+      "title": "MicroSilver Face & Body Spray 100 ml (na behandeling)",
+      "brand": "BYLEIJTENS",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15609971278199",
+      "sku": "",
+      "title": "DR IE TESTER 876 AQUA IDEALINE Ultra Moisturizing Face Serum",
+      "brand": "BYLEIJTENS",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15609996738935",
+      "sku": "",
+      "title": "Wetbrush EPIC Deluxe Detangler Black",
+      "brand": "BYLEIJTENS",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15609999950199",
+      "sku": "29243",
+      "title": "Wetbrush RETAIL Disney Love - Lilo & Stitch",
+      "brand": "BYLEIJTENS",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15610026000759",
+      "sku": "",
+      "title": "Deborah Milano TESTER 24Ore Perfect Fluid Concealer 3.2",
+      "brand": "BYLEIJTENS",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15610034717047",
+      "sku": "",
+      "title": "Debby Kiss Me Lipstick 02, Warm Nude",
+      "brand": "BYLEIJTENS",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15610034749815",
+      "sku": "",
+      "title": "Debby Kiss Me Lipstick 09, Ruby Red",
+      "brand": "BYLEIJTENS",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15610034815351",
+      "sku": "",
+      "title": "Debby Kiss Me Lipstick 10, Wine Red",
+      "brand": "BYLEIJTENS",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15610044907895",
+      "sku": "",
+      "title": "Debby TESTER 100% Clean Fluid Concealer 1.5",
+      "brand": "BYLEIJTENS",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15610225721719",
+      "sku": "",
+      "title": "Debby Kiss Me Lipstick 13, Sweet Strawberry",
+      "brand": "BYLEIJTENS",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15610231030135",
+      "sku": "",
+      "title": "Olivia Garden DOOS Fingerbrush Small (120 stuks)",
+      "brand": "BYLEIJTENS",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15610231095671",
+      "sku": "",
+      "title": "Olivia Garden DOOS Fingerbrush Medium (120 stuks)",
+      "brand": "BYLEIJTENS",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15610231128439",
+      "sku": "",
+      "title": "Olivia Garden DOOS Fingerbrush Large (60 stuks)",
+      "brand": "BYLEIJTENS",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15610234634615",
+      "sku": "50333",
+      "title": "Teaology Tester Matcha Latte 200 ml",
+      "brand": "BYLEIJTENS",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15610239189367",
+      "sku": "",
+      "title": "Mavala INSERT Mavalip (16 kleuren + testers) (1/2)",
+      "brand": "BYLEIJTENS",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15610242564471",
+      "sku": "606794",
+      "title": "Tweezerman Studio Line 15x LED Lighted Mirror",
+      "brand": "BYLEIJTENS",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15610254360951",
+      "sku": "748405",
+      "title": "Alessandro Striplac Hoof Stick",
+      "brand": "BYLEIJTENS",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15610281034103",
+      "sku": "CO-BL1PC-0000L",
+      "title": "Olivia Garden Black Label Comb Large",
+      "brand": "Olivia Garden",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15610281132407",
+      "sku": "CO-BL1PC-0000S",
+      "title": "Olivia Garden BLACK LABEL COMB SMALL",
+      "brand": "BYLEIJTENS",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15610281197943",
+      "sku": "CO-CB1PC-SC004",
+      "title": "Olivia Garden CARBON+ION COMB SC-4",
+      "brand": "BYLEIJTENS",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15610281460087",
+      "sku": "ID1733",
+      "title": "Olivia Garden Fingerbrush Care Iconic Double Bristles Black",
+      "brand": "BYLEIJTENS",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15610281492855",
+      "sku": "ID2004",
+      "title": "Olivia Garden Expert Blowout Shine White & Grey 35mm",
+      "brand": "BYLEIJTENS",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15610281525623",
+      "sku": "ID2005",
+      "title": "Olivia Garden Expert Blowout Shine White & Grey 45mm",
+      "brand": "BYLEIJTENS",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15610281558391",
+      "sku": "ID2006",
+      "title": "Olivia Garden Expert Blowout Shine White & Grey 55m",
+      "brand": "BYLEIJTENS",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15610289324407",
+      "sku": "",
+      "title": "Teaology GLORIFIER Serum Infusions",
+      "brand": "BYLEIJTENS",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15610289586551",
+      "sku": "",
+      "title": "Paraffine Sokken Set 1 paar",
+      "brand": "BYLEIJTENS",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15610294829431",
+      "sku": "T50088",
+      "title": "Teaology Tea Glow Exfoliating Toner 50 ml",
+      "brand": "BYLEIJTENS",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15610294894967",
+      "sku": "T50294",
+      "title": "Teaology Matcha Repair Hair Care Kit",
+      "brand": "BYLEIJTENS",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15610713506167",
+      "sku": "",
+      "title": "MicroSilver Face & Body Spray 100 ml (na behandeling)",
+      "brand": "BYLEIJTENS",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15610744537463",
+      "sku": "",
+      "title": "DR IE TESTER 876 AQUA IDEALINE Ultra Moisturizing Face Serum",
+      "brand": "BYLEIJTENS",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15610751910263",
+      "sku": "",
+      "title": "Wetbrush EPIC Deluxe Detangler Black",
+      "brand": "BYLEIJTENS",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15610787758455",
+      "sku": "",
+      "title": "Deborah Milano TESTER 24Ore Perfect Fluid Concealer 3.2",
+      "brand": "BYLEIJTENS",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15610803683703",
+      "sku": "",
+      "title": "Debby Kiss Me Lipstick 02, Warm Nude",
+      "brand": "BYLEIJTENS",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15610805158263",
+      "sku": "",
+      "title": "Debby Kiss Me Lipstick 09, Ruby Red",
+      "brand": "BYLEIJTENS",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15610805322103",
+      "sku": "",
+      "title": "Debby Kiss Me Lipstick 10, Wine Red",
+      "brand": "BYLEIJTENS",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15610821509495",
+      "sku": "",
+      "title": "Debby TESTER 100% Clean Fluid Concealer 1.5",
+      "brand": "BYLEIJTENS",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15610871873911",
+      "sku": "",
+      "title": "Debby Kiss Me Lipstick 13, Sweet Strawberry",
+      "brand": "BYLEIJTENS",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15610915684727",
+      "sku": "",
+      "title": "Mavala INSERT Mavalip (16 kleuren + testers) (1/2)",
+      "brand": "BYLEIJTENS",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15611037090167",
+      "sku": "",
+      "title": "Teaology GLORIFIER Serum Infusions",
+      "brand": "BYLEIJTENS",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15611038597495",
+      "sku": "",
+      "title": "Paraffine Sokken Set 1 paar",
+      "brand": "BYLEIJTENS",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15615106744695",
+      "sku": "4503147",
+      "title": "Collistar GWP Anticellulite Even Finish Cryo-Gel 50 ml",
+      "brand": "Collistar",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15615106777463",
+      "sku": "4503142",
+      "title": "Collistar GWP Elasticizing Firming Talasso-Scrub 70 gr.",
+      "brand": "Collistar",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15615106842999",
+      "sku": "4503141",
+      "title": "Collistar GWP Hydra Smoothing Sublime Fluid 50 ml",
+      "brand": "Collistar",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15615106974071",
+      "sku": "4503158",
+      "title": "Collistar GWP Hydra-Illuminating Sublime Talasso-Scrub 70 gr",
+      "brand": "Collistar",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15615107498359",
+      "sku": "4502348",
+      "title": "Collistar GWP Lift HD+ Lifting Firming Cream 15 ml",
+      "brand": "Collistar",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15615107563895",
+      "sku": "4503535",
+      "title": "Collistar GWP Mini Professional Eye Pencil Black",
+      "brand": "Collistar",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15615107694967",
+      "sku": "4502836",
+      "title": "Collistar GWP Pouch Liberating Beauty",
+      "brand": "Collistar",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15615153799543",
+      "sku": "K90890",
+      "title": "Collistar 1/2 TRAY Professional Brow Gels (4 cavities)",
+      "brand": "Collistar",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15615154225527",
+      "sku": "4502234",
+      "title": "Collistar TRAY Area Promo 24 x 24 Puro Gioiello",
+      "brand": "Collistar",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15615154717047",
+      "sku": "K93018",
+      "title": "Collistar TRAY Foundation Impeccabile (6 cavities)",
+      "brand": "Collistar",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15615155437943",
+      "sku": "4502751",
+      "title": "Collistar 1/2 TRAY Professional Eye Pencils",
+      "brand": "Collistar",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15615155994999",
+      "sku": "4501553",
+      "title": "Collistar 1/2 TRAY Educational Nudo Second Skin Foundation",
+      "brand": "Collistar",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15615156322679",
+      "sku": "K93119",
+      "title": "Collistar GT Base Nude (2/4)",
+      "brand": "Collistar",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15615156486519",
+      "sku": "4501084",
+      "title": "Collistar GT Visual Holder containing pocket (3/4)",
+      "brand": "Collistar",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15615156715895",
+      "sku": "K90880",
+      "title": "Collistar GT Visual Plate Holder 36 x 24 (4/4)",
+      "brand": "Collistar",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15615873646967",
+      "sku": "300085",
+      "title": "Deborah Milano GWP Easy Color Blush Lipstick + Highlighter",
+      "brand": "Deborah Milano",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15615889670519",
+      "sku": "300072",
+      "title": "Deborah Milano, Pura & Debby Presentatie Schaal",
+      "brand": "Deborah Milano",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15615889801591",
+      "sku": "300086",
+      "title": "Deborah Milano Wobbler + A5 GWP Easy Color",
+      "brand": "Deborah Milano",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15617675428215",
+      "sku": "300087",
+      "title": "Deborah Milano WOBBLER Mascara actie",
+      "brand": "Deborah Milano",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15617795686775",
+      "sku": "608989",
+      "title": "Tweezerman MAGNETIC COUNTER DISPLAY Large (retail & studio)",
+      "brand": "Tweezerman",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15618126938487",
+      "sku": "K93112",
+      "title": "Collistar 1/2 TRAY NOT Educational (12 x 12)",
+      "brand": "BYLEIJTENS",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15619167388023",
+      "sku": "509298",
+      "title": "Deborah Milano Perfume Mist, Floral Bloom & Musk",
+      "brand": "BYLEIJTENS",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15619168633207",
+      "sku": "509311",
+      "title": "Deborah Milano Perfume Mist, Milky Vanilla & Almond",
+      "brand": "BYLEIJTENS",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15619168665975",
+      "sku": "509335",
+      "title": "Deborah Milano Perfume Mist, Sweet Violet & Orchid",
+      "brand": "BYLEIJTENS",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15619168698743",
+      "sku": "509359",
+      "title": "Deborah Milano Perfume Mist, Juicy Berry & Woods",
+      "brand": "BYLEIJTENS",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15619168731511",
+      "sku": "509373",
+      "title": "Deborah Milano Perfume Mist, Golden Caramel & Pistachio",
+      "brand": "BYLEIJTENS",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15619168764279",
+      "sku": "509397",
+      "title": "Deborah Milano TESTER Perfume Mist, Floral Bloom & Musk",
+      "brand": "BYLEIJTENS",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15619168797047",
+      "sku": "509403",
+      "title": "Deborah Milano TESTER Perfume Mist, Milky Vanilla& Almond",
+      "brand": "BYLEIJTENS",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15619168829815",
+      "sku": "509410",
+      "title": "Deborah Milano TESTER Perfume Mist, Sweet Violet & Orchid",
+      "brand": "BYLEIJTENS",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15619168862583",
+      "sku": "509427",
+      "title": "Deborah Milano TESTER Perfume Mist, Juicy Berry & Woods",
+      "brand": "BYLEIJTENS",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15619168895351",
+      "sku": "509434",
+      "title": "Deborah Milano TESTER Perfume Mist, Gold Caramel & Pistachio",
+      "brand": "BYLEIJTENS",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15619170402679",
+      "sku": "499674",
+      "title": "Deborah Milano Infinistick Skin Booster Fdt 01, Neutral",
+      "brand": "BYLEIJTENS",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15619170435447",
+      "sku": "499698",
+      "title": "Deborah Milano Infinistick Skin Booster Fdt 02, Fair",
+      "brand": "BYLEIJTENS",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15619170533751",
+      "sku": "499711",
+      "title": "Deborah Milano Infinistick Skin Booster Fdt 03, Medium",
+      "brand": "BYLEIJTENS",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15619170566519",
+      "sku": "499735",
+      "title": "Deborah Milano Infinistick Skin Booster Fdt 04, Apricot",
+      "brand": "BYLEIJTENS",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15619170599287",
+      "sku": "499759",
+      "title": "Deborah Milano Infinistick Skin Booster Fdt 05, Amber",
+      "brand": "BYLEIJTENS",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15619170632055",
+      "sku": "499773",
+      "title": "Deborah Milano TESTER Infinistick Skin Booster Fdt 01",
+      "brand": "BYLEIJTENS",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15619174236535",
+      "sku": "499780",
+      "title": "Deborah Milano TESTER Infinistick Skin Booster Fdt 02",
+      "brand": "BYLEIJTENS",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15619174269303",
+      "sku": "499797",
+      "title": "Deborah Milano TESTER Infinistick Skin Booster Fdt 03",
+      "brand": "BYLEIJTENS",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15619174302071",
+      "sku": "499803",
+      "title": "Deborah Milano TESTER Infinistick Skin Booster Fdt 04",
+      "brand": "BYLEIJTENS",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15619174334839",
+      "sku": "499810",
+      "title": "Deborah Milano TESTER Infinistick Skin Booster Fdt 05",
+      "brand": "BYLEIJTENS",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15619174400375",
+      "sku": "499834",
+      "title": "Deborah Milano COUVETTE Infinistick Skin Booster Foundation",
+      "brand": "BYLEIJTENS",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15619174433143",
+      "sku": "506693",
+      "title": "Debby Peach Skin Tint Crush - Soft Glow 01",
+      "brand": "BYLEIJTENS",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15619174498679",
+      "sku": "506716",
+      "title": "Debby Peach Skin Tint Crush - Soft Glow 02",
+      "brand": "BYLEIJTENS",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15619174564215",
+      "sku": "506730",
+      "title": "Debby Peach Skin Tint Crush - Soft Glow 03",
+      "brand": "BYLEIJTENS",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15619174596983",
+      "sku": "506754",
+      "title": "Debby Peach Skin Tint Crush - Soft Glow 04",
+      "brand": "BYLEIJTENS",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15619174760823",
+      "sku": "506778",
+      "title": "Debby Peach Skin Tint Crush - Soft Glow 05",
+      "brand": "BYLEIJTENS",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15619174793591",
+      "sku": "506792",
+      "title": "Debby TESTER Skin Tint Crush - Soft Glow 01",
+      "brand": "BYLEIJTENS",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15619176530295",
+      "sku": "506808",
+      "title": "Debby TESTER Skin Tint Crush - Soft Glow 02",
+      "brand": "BYLEIJTENS",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15619176563063",
+      "sku": "506815",
+      "title": "Debby TESTER Skin Tint Crush - Soft Glow 03",
+      "brand": "BYLEIJTENS",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15619176595831",
+      "sku": "506822",
+      "title": "Debby TESTER Skin Tint Crush - Soft Glow 04",
+      "brand": "BYLEIJTENS",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15619176661367",
+      "sku": "506839",
+      "title": "Debby TESTER Skin Tint Crush - Soft Glow 05",
+      "brand": "BYLEIJTENS",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15619176759671",
+      "sku": "507096",
+      "title": "Debby COUVETTE Skin Tint Crush - Soft Glow",
+      "brand": "BYLEIJTENS",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15619510796663",
+      "sku": "519495",
+      "title": "Deborah Milano DISPLAY Perfume Mists (empty)",
+      "brand": "BYLEIJTENS",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15619591995767",
+      "sku": "MAGIC5",
+      "title": "Patchology Eye Want Magic Eye Gels - 5 pairs/box",
+      "brand": "BYLEIJTENS",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15619592028535",
+      "sku": "MAGIC1",
+      "title": "Patchology Eye Want Magic Eye Gels - Single",
+      "brand": "BYLEIJTENS",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15620594139511",
+      "sku": "K90881",
+      "title": "Collistar GT Visual Plate Holder 48 x 24",
+      "brand": "Collistar",
+      "image": null,
+      "status": "geen-inci",
+      "hits": []
+    },
+    {
+      "id": "gid://shopify/Product/15620594205047",
+      "sku": "4503046",
+      "title": "Collistar Visual Magnetico Mascara GTS",
+      "brand": "Collistar",
       "image": null,
       "status": "geen-inci",
       "hits": []
